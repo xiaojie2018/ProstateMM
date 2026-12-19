@@ -39,3 +39,44 @@ For F the raw mean probability is used in Figure B4. Table 3 applies the [develo
 The public files contain aggregate measurements, parameter estimates and figures without patient images. Individual records, tissue images and patient-linked inputs require controlled access. No credentials or decryption key are part of the public checkout. Raw slides and upstream pretrained encoders are not redistributed.
 
 Study sources include [TCGA-PRAD](https://portal.gdc.cancer.gov/projects/TCGA-PRAD), [GSE70769](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70769) and [GSE70768](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70768). This release is for research use.
+
+## Reproduce the reported analyses
+
+Use Python 3.10 in a clean environment. Run these commands at the repository root. The public check uses the published matrices and ROC coordinates to recompute the QWK values, Table 2, the six AUROCs, average precision and the top-20 counts.
+
+```sh
+python -m pip install -r requirements.txt
+python -B src/check_results.py
+```
+
+The [study data release](https://github.com/xiaojie2018/ProstateMM/releases/tag/paper-data-v2) contains three encrypted archives. The [manifest](data/manifest.json) lists the sizes and SHA-256 digests of the archives and their contents. Access to individual data requires separate authorisation from the investigators and compliance with the source data terms. Keep the key and all restored data outside this repository.
+
+| Archive | Contents |
+|---|---|
+| paper-inputs | Patient splits, outcome masks, clinical variables, 20-gene inputs, regional histology descriptors, per-member reference predictions, selected case indices and the two external cohorts |
+| paper-expression | TCGA log-transformed TPM and the 19,939-gene background for the two enrichment scores in 337 patients |
+| paper-cases | Figures B1–B5 and S1 and three tables of case measurements. The pages of the histology PDF correspond to B1, B3 and B2 in that order. |
+
+For authorised analysis, set `KEY` to the path of the separately held key file. The following commands use the GitHub CLI and GnuPG. The destination for restoration must be new.
+
+```sh
+gh release download paper-data-v2 -R xiaojie2018/ProstateMM -p '*.gpg' -D ../paper-parts
+python -B src/restore.py ../paper-parts "$KEY" ../paper-inputs
+python -B src/analysis.py ../paper-inputs --refit
+python -B src/check_results.py --inputs ../paper-inputs --ci
+```
+
+The analysis refits the two grade extensions and the regression models for A–E using the stored model inputs. It uses the archived histology projection and spatial network predictions. The scoring check reconstructs both enrichment scores, all six ROC traces and the intervals reported in Tables 3 and 4 with 50,000 patient resamples stratified by recorded outcome. The external preprocessing in D computes gene ranks within each platform cohort, including the unlabelled Stockholm profile. External outcomes are excluded from fitting.
+
+In `patients.json`, the 316 fitting patients precede the 79 evaluation patients. Grades 0–3 encode GG1, GG2, GG3 and GG4/5. A BCR value of −1 marks a missing label. For binary outcomes the linked input matrix uses 269 fitting and 68 evaluation records. Use the supplied row maps in `analysis.py` when comparing predictions across files.
+
+### Spatial networks
+
+[Spatial training and inference](src/spatial.py) starts with frozen DINOv2 features. For each slide the input is a numeric file `tiles/Sxxxx.npz` with a tile-by-768 feature matrix named `features` and a tile-by-2 location matrix named `coords`. The 441 slides contain 5,310,252 tiles. These arrays are required to run the spatial networks directly. The regional summaries in the study data release suffice for the tabular checks above.
+
+```sh
+python -B src/spatial.py grade ../paper-inputs
+python -B src/spatial.py bcr ../paper-inputs
+```
+
+To train individual members use `--seed 2026`, `--seed 2027` or `--seed 2028` with `--fit` and a new output path. For example, `python -B src/spatial.py grade ../paper-inputs --seed 2026 --fit ../grade_2026.pt`. Training used GPU computation with bfloat16 autocasting. Software and hardware can affect numerical reproducibility. The replay checks member probabilities to an absolute tolerance of 0.0001 and checks the final histology classes or the set of 20 highest recurrence scores.

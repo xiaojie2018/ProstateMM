@@ -1,0 +1,126 @@
+{
+  "release": "paper-data-v2",
+  "parts": [
+    {
+      "name": "paper-cases.tar.gpg",
+      "bytes": 4343757,
+      "sha256": "a28b16cd3ceb648e10447363b09c490d4a325471d76ba2e3053857fe9e0083aa",
+      "files": [
+        {
+          "path": "cases/B1_B3.csv",
+          "sha256": "1031cb1b6e878e193c1593fb83fe33f7459023b33cf59f967f538ff671a77800",
+          "bytes": 644
+        },
+        {
+          "path": "cases/B4.csv",
+          "sha256": "dbc2859ec690fd6363cddf49561c41a9529b49881b0eaea24cf3579b02ff60c1",
+          "bytes": 221
+        },
+        {
+          "path": "cases/B5.csv",
+          "sha256": "e9d6fdb39724a7a8e4979b2148df68d2141ccc0a3a27429949d424e48d469145",
+          "bytes": 828
+        },
+        {
+          "path": "cases/Figure_S1.pdf",
+          "sha256": "1df29b0d4efd1bde7ee4c4f7a2a5269391a4180ad9a199bf9e9cf948f2bdef72",
+          "bytes": 1793340
+        },
+        {
+          "path": "cases/fig-external-cases.pdf",
+          "sha256": "788f3a8d28863e66a3c33b9b201e13c3091941599ef5ef417844f028e834b93f",
+          "bytes": 25048
+        },
+        {
+          "path": "cases/fig-follow-up.pdf",
+          "sha256": "c91c6854192c70c81dce99f607e04c25dc6003dfbda1cb29489736ebbc4fbb86",
+          "bytes": 64070
+        },
+        {
+          "path": "cases/fig-histology-cases.pdf",
+          "sha256": "ce9511570b074c8794e7a6933979c29d39775508cba35c9c682c2a01d2fc9204",
+          "bytes": 2444314
+        }
+      ]
+    },
+    {
+      "name": "paper-expression.tar.gpg",
+      "bytes": 44768610,
+      "sha256": "029783eb0d12a77651e7cd49e85108d530a019e088a7b60e8de97097ed9dbd62",
+      "files": [
+        {
+          "path": "background.json",
+          "sha256": "d1a238859faf08bacae7a39954f86d9226a64b63c09669f495457ce6ae85999c",
+          "bytes": 231282
+        },
+        {
+          "path": "expression.npz",
+          "sha256": "c625ea5fdee6a83bdf15124c6f75f58df1f71ec54da58db5798a48cab8876a97",
+          "bytes": 44507211
+        }
+      ]
+    },
+    {
+      "name": "paper-inputs.tar.gpg",
+      "bytes": 37966263,
+      "sha256": "78961f4ed34d5acc84f58726812d25ec299508bbc7b997bf91c0f91a080e8bfb",
+      "files": [
+        {
+          "path": "Cambridge.npz",
+          "sha256": "c012f5bda7bd3dd30433eba3906dbcc41f703d6a03184d33d15fc8cd4eef666c",
+          "bytes": 18788
+        },
+        {
+          "path": "Stockholm.npz",
+          "sha256": "14de81f77a7378e4baa9b40814fce6630732ff00596c86787199cb6f26ffa91a",
+          "bytes": 15753
+        },
+        {
+          "path": "bcr_eval.npz",
+          "sha256": "db3755a4743715e1ca7c90e48baa6e9e4817aba11e8e5b8e03c0559d03524718",
+          "bytes": 6333
+        },
+        {
+          "path": "clinical.npz",
+          "sha256": "3dfab521f873ff127024ff6ea767666527637d4b439eeecc8b4edf4aeed1cfcf",
+          "bytes": 5819
+        },
+        {
+          "path": "grading_eval.npz",
+          "sha256": "75fc6310283b68b7d5269291933e2075d60ccb741d426024c909ba6f93c1126d",
+          "bytes": 12356
+        },
+        {
+          "path": "histology_blocks.npz",
+          "sha256": "25c6abef1daab99895bd6250a98142e7da52127de8b1c138cbafe01a0b36eef0",
+          "bytes": 37496909
+        },
+        {
+          "path": "illustrations.json",
+          "sha256": "6525e4b433c111d980ba4c5b8c9da170c36eddb8f28bff56c434fb8ff5a8da4b",
+          "bytes": 119
+        },
+        {
+          "path": "patients.json",
+          "sha256": "afcf99b1c558f562040402337f831d9ea12352d17b969a937dd379871e1c3d23",
+          "bytes": 85542
+        },
+        {
+          "path": "reference.npz",
+          "sha256": "ad5a6a6f9b5fe452b895e87a90db8fbf85352ad2d8fccd804bbea5fba29d260b",
+          "bytes": 39782
+        },
+        {
+          "path": "rna20.npz",
+          "sha256": "4c7f53a0fecd7bfe8e5d89fae87870b3574f0db6d851d03e6815ffc93c665c47",
+          "bytes": 49565
+        },
+        {
+          "path": "tile_seeds.npz",
+          "sha256": "d005d46093d62a206d7e12542471d47d99bd82526ee7310965b6c55fe7c06060",
+          "bytes": 205079
+        }
+      ]
+    }
+  ]
+}
