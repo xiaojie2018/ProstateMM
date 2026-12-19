@@ -74,6 +74,13 @@ In `patients.json`, the 316 fitting patients precede the 79 evaluation patients.
 
 [Spatial training and inference](src/spatial.py) starts with frozen DINOv2 features. For each slide the input is a numeric file `tiles/Sxxxx.npz` with a tile-by-768 feature matrix named `features` and a tile-by-2 location matrix named `coords`. The 441 slides contain 5,310,252 tiles. These arrays are required to run the spatial networks directly. The regional summaries in the study data release suffice for the tabular checks above.
 
+The [encrypted tile release](https://github.com/xiaojie2018/ProstateMM/releases/tag/paper-tiles-v1) contains all 441 slide arrays in 33 parts. The [tile manifest](data/tiles.json) gives the size, digest and tile count for each restored file. Use the same key as the study data. To restore all inputs in one step, first download the three study archives as above, then run the following with at least 35 GB of free space. Choose a new destination if the study data are already restored.
+
+```sh
+gh release download paper-tiles-v1 -R xiaojie2018/ProstateMM -p '*.gpg' -D ../paper-parts
+python -B src/restore.py ../paper-parts "$KEY" ../paper-inputs --tiles
+```
+
 For investigators with institutional archive access, [the slide index](data/histology_sources.json) identifies the 33 source archives by size and digest. Run `python -B src/import_slides.py ../authorised-archives ../paper-inputs` to read just the two numeric arrays per slide. The importer checks the archive and each member before converting the data to the aliases in the patient split. The original HDF5 filenames and embedded metadata remain in controlled storage.
 
 ```sh
