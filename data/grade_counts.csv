@@ -1,0 +1,13 @@
+﻿model,overall_QWK,recorded,total,pred_GG1,pred_GG2,pred_GG3,pred_GG45
+V4 GB,0.6788,GG1,8,5,3,0,0
+V4 GB,0.6788,GG2,23,6,10,4,3
+V4 GB,0.6788,GG3,18,1,4,8,5
+V4 GB,0.6788,GG4/5,30,0,4,4,22
+V4 GB with age + pT,0.7198,GG1,8,5,2,1,0
+V4 GB with age + pT,0.7198,GG2,23,6,10,6,1
+V4 GB with age + pT,0.7198,GG3,18,1,5,10,2
+V4 GB with age + pT,0.7198,GG4/5,30,0,3,4,23
+V4 GB with age + pT + pN,0.7206,GG1,8,5,2,1,0
+V4 GB with age + pT + pN,0.7206,GG2,23,6,9,7,1
+V4 GB with age + pT + pN,0.7206,GG3,18,1,5,10,2
+V4 GB with age + pT + pN,0.7206,GG4/5,30,0,3,3,24
