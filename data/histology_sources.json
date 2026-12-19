@@ -1,0 +1,2881 @@
+{
+  "archives": [
+    {
+      "name": "features_dinov2-001.tar",
+      "bytes": 479979520,
+      "sha256": "0cd0188cbf836e68f9f4f742bef8bde83b92af2ead06d5de3b77384e8fa9cb23",
+      "slides": [
+        {
+          "slide": "S0341",
+          "bytes": 60094856,
+          "sha256": "dfba0fffbf23027b8d446a8cf660e19e2766758c4a556623330c2e0daa5cbc9f",
+          "n": 19374
+        },
+        {
+          "slide": "S0000",
+          "bytes": 79855800,
+          "sha256": "0f56fb1474c5f68f3c36c7625c283cf566527587a54f9864140074f0b1ff7f0c",
+          "n": 25633
+        },
+        {
+          "slide": "S0001",
+          "bytes": 52978168,
+          "sha256": "1a9b7c0b34c5dd968a61e35604519c3a08f01c12f3fc49cb269b0c37361aff76",
+          "n": 16949
+        },
+        {
+          "slide": "S0002",
+          "bytes": 37163240,
+          "sha256": "fa7d0e7c09854071974f9e83c355d30a3a506046b40e0a45fe0e1423502a4076",
+          "n": 11883
+        },
+        {
+          "slide": "S0003",
+          "bytes": 35581384,
+          "sha256": "346e43efc3a40b712038516908e7c80f01e269501f456f4aff8c02a4a0f915fe",
+          "n": 11321
+        },
+        {
+          "slide": "S0004",
+          "bytes": 16611464,
+          "sha256": "d05868af28075efebc7c3632836f614a10bcae385e1ab1915371b84dbddd36d0",
+          "n": 5349
+        },
+        {
+          "slide": "S0342",
+          "bytes": 45857848,
+          "sha256": "ed98381bf69526ab70eca7ded944ca9a4bd5d924ac8e444cd927339fa34852d6",
+          "n": 14624
+        },
+        {
+          "slide": "S0343",
+          "bytes": 59305432,
+          "sha256": "03547773b30cb42275b899100d7cf6c82e641b4a174dc4984f949b7b34f6a0f5",
+          "n": 19187
+        },
+        {
+          "slide": "S0005",
+          "bytes": 92507224,
+          "sha256": "dff4f32deedd5db6651f49260b5039a39b6e3c307cafddb5b40b8d5a45617045",
+          "n": 29915
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-002.tar",
+      "bytes": 488878080,
+      "sha256": "e4cd03af650dd7dbd3752a7a109e0f856b83a2ef5a65d34544c72b4f64b6b997",
+      "slides": [
+        {
+          "slide": "S0006",
+          "bytes": 71952824,
+          "sha256": "2f3b75226ec60578ad89974c6f4f415fcc601cf5a97360f69fcb255ff992896a",
+          "n": 23217
+        },
+        {
+          "slide": "S0007",
+          "bytes": 15817576,
+          "sha256": "fde0453ed782bf551358caa8bbb0d7df3e0bbfb12de6121c6cedbb1892e45c1d",
+          "n": 4883
+        },
+        {
+          "slide": "S0008",
+          "bytes": 6333512,
+          "sha256": "9e6aac121c796b9d5a0b4bd5056af506c3282bf358db7e7d355ae66b0650c7cc",
+          "n": 1953
+        },
+        {
+          "slide": "S0009",
+          "bytes": 8703464,
+          "sha256": "090c2850b7b0bf244cb308909454e25d39157ec39bb2f1592c1c479e9b69839f",
+          "n": 2619
+        },
+        {
+          "slide": "S0010",
+          "bytes": 4753208,
+          "sha256": "da837d0abab2b3b3071aa5f0d357d36ecc99e29ab0cb5b3f083fe966c3130a8a",
+          "n": 1488
+        },
+        {
+          "slide": "S0011",
+          "bytes": 15029320,
+          "sha256": "abd35823518b29902774da30943c11af68c68fdce15bfbe652175296c57b1db4",
+          "n": 4769
+        },
+        {
+          "slide": "S0012",
+          "bytes": 10285720,
+          "sha256": "a5735308e7fecddfb4c44a7cec9ed37d1f70a48bf98f5cfe77cd992816a39f5c",
+          "n": 3206
+        },
+        {
+          "slide": "S0013",
+          "bytes": 7913944,
+          "sha256": "d7cd0e9a7766d12ee582a38c17d6a4e54cacece90843aa306bcf6240e484bad1",
+          "n": 2426
+        },
+        {
+          "slide": "S0344",
+          "bytes": 6334872,
+          "sha256": "122c851d6c5d315244889852813d6242e6a56a9e700a647b279206847a8da5bb",
+          "n": 2038
+        },
+        {
+          "slide": "S0014",
+          "bytes": 4751752,
+          "sha256": "004115b21973cfd6ac8d6aef1a220794336675b63626286dc45e7248d7f0790c",
+          "n": 1397
+        },
+        {
+          "slide": "S0015",
+          "bytes": 15028152,
+          "sha256": "ef5d6d7239e91d051f104086845274aa25710c4fd7436e0feec62bd8f269e4c1",
+          "n": 4696
+        },
+        {
+          "slide": "S0016",
+          "bytes": 30049848,
+          "sha256": "a5465f7f53dd7c2008fa9d852c23d9362f8753753a869d51f3e6e28eebc4c49a",
+          "n": 9664
+        },
+        {
+          "slide": "S0017",
+          "bytes": 3962664,
+          "sha256": "cea2201893ec374af2215afe797b9159f9c8617a24fad82f7c81f5d896602f0d",
+          "n": 1231
+        },
+        {
+          "slide": "S0018",
+          "bytes": 9495720,
+          "sha256": "6a8e7fe097ee5c375680638594e7cdd123ba0a41b157ca6f61ab6b6afe3b1d91",
+          "n": 2983
+        },
+        {
+          "slide": "S0019",
+          "bytes": 7123864,
+          "sha256": "a08e79a90e0836485bfb293903b6018075b35adb3cbe7cf099a87406ba2bb420",
+          "n": 2198
+        },
+        {
+          "slide": "S0020",
+          "bytes": 3961000,
+          "sha256": "340f3de9ab89ad3d0e2522b3060754b753301d33c4efa5e8fb12a502af8f73e7",
+          "n": 1127
+        },
+        {
+          "slide": "S0021",
+          "bytes": 5542824,
+          "sha256": "8415f28e73ed922f13315899daa06b70c3a4577261808e8528a60c6b743dce7e",
+          "n": 1687
+        },
+        {
+          "slide": "S0022",
+          "bytes": 11864968,
+          "sha256": "e523281426b15f00a497dd02cc4bac74ee91da49e5e27f420d315c5eca04d0aa",
+          "n": 3605
+        },
+        {
+          "slide": "S0345",
+          "bytes": 15820520,
+          "sha256": "0e5ed14d8e9608ca6687df0bf55e978596392cee122a1aa6d721a3852d609082",
+          "n": 5067
+        },
+        {
+          "slide": "S0023",
+          "bytes": 6332072,
+          "sha256": "8cc2432f20395fc4628968f716aec330de5a86742397ea5bad7363cbc50b540a",
+          "n": 1863
+        },
+        {
+          "slide": "S0024",
+          "bytes": 9494040,
+          "sha256": "e24f8ffcdcd99cc537f35dde2409a9b319fde92133563ea19096930c8a50303b",
+          "n": 2878
+        },
+        {
+          "slide": "S0025",
+          "bytes": 6334968,
+          "sha256": "5e87567f2110a67c7076923243d38dc0f21a6b5cb6399e4bcc5abe45584f9e54",
+          "n": 2044
+        },
+        {
+          "slide": "S0026",
+          "bytes": 7914984,
+          "sha256": "80e9c749c31733194d8988b32c5f12687e789ef7dbbc9888d49b7c64c5838d4a",
+          "n": 2491
+        },
+        {
+          "slide": "S0027",
+          "bytes": 10287304,
+          "sha256": "07be5d1b27407d9e957edaa3268cd1db355857f0f61efcf258e4c500accf3820",
+          "n": 3305
+        },
+        {
+          "slide": "S0028",
+          "bytes": 34000968,
+          "sha256": "fd17d2b532608d4bca6361dc329fb6aa70ac99b01e2189b4e94016c4fd84b293",
+          "n": 10849
+        },
+        {
+          "slide": "S0029",
+          "bytes": 27677656,
+          "sha256": "fc6492c2419e2b0d2b458a50eaa718324b7a18a52b8dd2c513a16b07a91bde4e",
+          "n": 8858
+        },
+        {
+          "slide": "S0030",
+          "bytes": 29259208,
+          "sha256": "c8378ff1a4fa2d9df135f0bdb7c7105051cdf5940b0f77f90305c63d3634cc7b",
+          "n": 9401
+        },
+        {
+          "slide": "S0031",
+          "bytes": 49811864,
+          "sha256": "d575490e3b63c9a73a45c9bf06f78b15b3eda243f7271c5aa20dfc27bdd5306b",
+          "n": 15990
+        },
+        {
+          "slide": "S0346",
+          "bytes": 52979816,
+          "sha256": "827650d7c21ce765c719058347629491800aebd92a6c0358a84a8eaeb91ab37c",
+          "n": 17052
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-003.tar",
+      "bytes": 506880000,
+      "sha256": "a040568f280b08a1221593d6bb581b2bd29b3135f4976a3c1a3725c60b44b70e",
+      "slides": [
+        {
+          "slide": "S0347",
+          "bytes": 64047144,
+          "sha256": "b919a5603ffb4413dc10ada2b1ee49280fb9a2396ad6c65596c0e792d60b8c43",
+          "n": 20632
+        },
+        {
+          "slide": "S0032",
+          "bytes": 31627944,
+          "sha256": "dcd57e39a4720129b88c3cab11ff1ea651f42c6d436102c439e9e860ec80af7d",
+          "n": 9991
+        },
+        {
+          "slide": "S0033",
+          "bytes": 62464600,
+          "sha256": "998e34376bf387938f6314a8a85a64318f59ccffa3fb9c9e99ed5c312d7be1df",
+          "n": 20027
+        },
+        {
+          "slide": "S0034",
+          "bytes": 30840392,
+          "sha256": "05587d0ec080b85f6e5a505d20508e088357bdeaffabf3e5ea0b37ea43767725",
+          "n": 9921
+        },
+        {
+          "slide": "S0035",
+          "bytes": 32418856,
+          "sha256": "9de6b0a01fb37bdd124c27b132ccd43c08c5bb524f499f6abe84d80e039bb270",
+          "n": 10271
+        },
+        {
+          "slide": "S0036",
+          "bytes": 32419112,
+          "sha256": "b06cfe45dcd160201eaf7b255f35f5a6c46401564b99fdec1a6e153ced104dab",
+          "n": 10287
+        },
+        {
+          "slide": "S0037",
+          "bytes": 35582184,
+          "sha256": "83af55a14c0d7d25e3619c8f72177de0dae1802839e45521f848bbe72c710077",
+          "n": 11371
+        },
+        {
+          "slide": "S0038",
+          "bytes": 43486104,
+          "sha256": "8852c774e4dcd47c5f94e18de153c0bce2c135fac401be117f283881f175b731",
+          "n": 13846
+        },
+        {
+          "slide": "S0039",
+          "bytes": 37955352,
+          "sha256": "58ccfc7b4faff69e8ff02c44316af7f24fe7bee8a28e170517fb7be5979daa4f",
+          "n": 12238
+        },
+        {
+          "slide": "S0040",
+          "bytes": 51397160,
+          "sha256": "683f8225bc46d4c84447b742155e1460f79f01b7f661547986937c2f37280ba5",
+          "n": 16440
+        },
+        {
+          "slide": "S0041",
+          "bytes": 58511640,
+          "sha256": "5822e2fa2434ad930cb07288fe33fd1041cfae554f2928fedb3e85541128f1c3",
+          "n": 18727
+        },
+        {
+          "slide": "S0042",
+          "bytes": 26097768,
+          "sha256": "834a873adf066fa98235f851d667cfc1b1aa1eb242024ae52fb140080c713f21",
+          "n": 8419
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-004.tar",
+      "bytes": 520325120,
+      "sha256": "68630e25651ef82a0f50be8b1640164da669c1c1f88c67e07472103768b06243",
+      "slides": [
+        {
+          "slide": "S0043",
+          "bytes": 34000168,
+          "sha256": "f17fd5d344fc2f85faa775230ee1fc6ff3e33325228df5aabbde5273a5d7a09b",
+          "n": 10799
+        },
+        {
+          "slide": "S0044",
+          "bytes": 24515144,
+          "sha256": "f8af246811a37b4406bd6831089b903bf23edf5987b615dfb59bcdb2c4e02d32",
+          "n": 7809
+        },
+        {
+          "slide": "S0045",
+          "bytes": 52189688,
+          "sha256": "4f28be8ba6fce9a642cc07a5bacd7c788c4390402c26d90c555eda95eec26e39",
+          "n": 16821
+        },
+        {
+          "slide": "S0046",
+          "bytes": 31628072,
+          "sha256": "44f303b69fb9d59b7e7582b6913b6dafbf61b41fd1eb45752dbc03e79c13abe6",
+          "n": 9999
+        },
+        {
+          "slide": "S0047",
+          "bytes": 42695400,
+          "sha256": "1a1c43037e9a8cc38b35b3d5977b31aa9536110699e133ccedcb60e6da106550",
+          "n": 13579
+        },
+        {
+          "slide": "S0048",
+          "bytes": 27678744,
+          "sha256": "a99f93cc66cea1d5a64ee967ba6b5f7e24572029d58e4097f3cce6819f577794",
+          "n": 8926
+        },
+        {
+          "slide": "S0049",
+          "bytes": 48230008,
+          "sha256": "75d943d5fae1b67d2fde95ea1cda10da6b1ea788a5b4c7a06c3541bccc9893fb",
+          "n": 15428
+        },
+        {
+          "slide": "S0348",
+          "bytes": 27677064,
+          "sha256": "9411e0b3f5d3a05a04558e593e3229420a0a06cfa397380ac8a27ac6bcf56bae",
+          "n": 8821
+        },
+        {
+          "slide": "S0050",
+          "bytes": 30046920,
+          "sha256": "18adc5e6b183ca63cedefe611fc617d530f0363d3535647cb005ccd0029431ad",
+          "n": 9481
+        },
+        {
+          "slide": "S0051",
+          "bytes": 41116056,
+          "sha256": "c08cfd180827eba2b67cd9619c01552e7ecbc2d96d612d10981a5316fdc9d580",
+          "n": 13174
+        },
+        {
+          "slide": "S0052",
+          "bytes": 35580584,
+          "sha256": "703f7723562ded186d8fbaa403105bc0fc8912dcb765f03caf4322ecbfb95f33",
+          "n": 11271
+        },
+        {
+          "slide": "S0349",
+          "bytes": 50601592,
+          "sha256": "3249bd3660442d5281d0dbe020bb0786e5965a4f143510019c4648a820dd0b8c",
+          "n": 16196
+        },
+        {
+          "slide": "S0053",
+          "bytes": 28468216,
+          "sha256": "1d760d6ab25df6e440ad6669a6d233de72fdd4d6e4a13cda251bab4fa79a3458",
+          "n": 9116
+        },
+        {
+          "slide": "S0350",
+          "bytes": 32418952,
+          "sha256": "419fdf001b1916647712378d070592474b3b524a3f4d286254f03203571ffb8c",
+          "n": 10277
+        },
+        {
+          "slide": "S0054",
+          "bytes": 13447336,
+          "sha256": "49a1fa09432309498d53ac17e4a8fe188ca285c82f9986d4290788d7cdd79c4d",
+          "n": 4199
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-005.tar",
+      "bytes": 517949440,
+      "sha256": "073f80cd507a423b68166a5c2b8492c63a7334e72e57124bdc94d25c2fdc3dab",
+      "slides": [
+        {
+          "slide": "S0055",
+          "bytes": 48231720,
+          "sha256": "202fc2ac5daed528343f6bf3683790bd0dfa3f62f3cfc42fd5a44d445cf2d83e",
+          "n": 15535
+        },
+        {
+          "slide": "S0351",
+          "bytes": 47440648,
+          "sha256": "a6b7220a4bb6dfd156f51ed1065ae983746f36c189550d02ca470d3d983d0c7f",
+          "n": 15245
+        },
+        {
+          "slide": "S0352",
+          "bytes": 30048168,
+          "sha256": "e361b77edac5c9ef893013a8f8112577eb69fed9a0a4cb1858c7d2b6a06eb79c",
+          "n": 9559
+        },
+        {
+          "slide": "S0353",
+          "bytes": 17398504,
+          "sha256": "78bf53a8db3baf621709edc7fc5c8614b12fe195abd4f845f06c9703ffd4a965",
+          "n": 5387
+        },
+        {
+          "slide": "S0056",
+          "bytes": 68791240,
+          "sha256": "704abc35af6225f7b043fbc5ab2fcbf56b38915967d1888dbbda2208101e6462",
+          "n": 22226
+        },
+        {
+          "slide": "S0057",
+          "bytes": 52978888,
+          "sha256": "f19135fb596e01b8b70b90bf65e05009ccc668da5ff9985f1edc50451d9d479a",
+          "n": 16994
+        },
+        {
+          "slide": "S0058",
+          "bytes": 54559928,
+          "sha256": "26b2f99accc026599f8a771149937b519ed155857d59373b3e5b4d29c5fd4a8a",
+          "n": 17505
+        },
+        {
+          "slide": "S0059",
+          "bytes": 41906120,
+          "sha256": "4bebebd234eaf9f2015fa8a91d32709541cebe4da898c8546d0e0fccdc0dcfe4",
+          "n": 13401
+        },
+        {
+          "slide": "S0354",
+          "bytes": 51399416,
+          "sha256": "824b64cb612aeefa5b787b4a59c1e934d3ff7a4f948c70231ffb1e159806b26d",
+          "n": 16581
+        },
+        {
+          "slide": "S0060",
+          "bytes": 29258440,
+          "sha256": "80e8a802b7958f9fce4b781ab243034004a7db6df68f03c1852d454c04ac5d48",
+          "n": 9353
+        },
+        {
+          "slide": "S0061",
+          "bytes": 32419592,
+          "sha256": "188f41a3f8dc08c51be075586250b0e3e7feeebd5c1485b3717e6e4ed7b17e51",
+          "n": 10317
+        },
+        {
+          "slide": "S0062",
+          "bytes": 43485896,
+          "sha256": "51e001bdbfb1837d5e9d8025ae49334e8792e43cddb8c0123bc43e31e9ae5ccc",
+          "n": 13833
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-006.tar",
+      "bytes": 499752960,
+      "sha256": "e30fd0dfd34cedd338462affbd3bcb632b796ca5841cc26ad3d505281a24c737",
+      "slides": [
+        {
+          "slide": "S0355",
+          "bytes": 42698952,
+          "sha256": "a87ce33d2266354cb1cd7ba852c9d862f05e62e37a7b6356e730faea3ca54345",
+          "n": 13801
+        },
+        {
+          "slide": "S0063",
+          "bytes": 52979176,
+          "sha256": "e013d936dc0cc6900a4106369346342464cb9df954f407d376f79b96cb34fb87",
+          "n": 17012
+        },
+        {
+          "slide": "S0356",
+          "bytes": 49812856,
+          "sha256": "fc9230c25656cbb3ba877a4203835836d6c79e5885b611e0094225ce724dd203",
+          "n": 16052
+        },
+        {
+          "slide": "S0064",
+          "bytes": 48231688,
+          "sha256": "e4143b7f622f76ed2c5a9b79b1db21e807740f79d4ee496903bd76dfab88e543",
+          "n": 15533
+        },
+        {
+          "slide": "S0065",
+          "bytes": 45857576,
+          "sha256": "5ec26e42279a2ac5e47be56a9dba51d6cffcf8139603ae86f4bf705bf148860a",
+          "n": 14607
+        },
+        {
+          "slide": "S0066",
+          "bytes": 53770552,
+          "sha256": "11f50b404615e97ad00f67abea4d0ac64d7bfeda0f8fe42e60123cf3a06358b0",
+          "n": 17321
+        },
+        {
+          "slide": "S0067",
+          "bytes": 41114456,
+          "sha256": "4864387b6c68cf7ed02463d14a05f5b759a41ca3ee57a7f12a3c643a0faec819",
+          "n": 13074
+        },
+        {
+          "slide": "S0068",
+          "bytes": 45070696,
+          "sha256": "248c0ecd3427092587aede865ec2e0f52ea6610d3bd80e0e8abd1b038c2e0605",
+          "n": 14579
+        },
+        {
+          "slide": "S0069",
+          "bytes": 42698952,
+          "sha256": "4cdf4c8697bf0423d2f4afd584a2b2a78bfc3d4c472d1705d80739ecaa6e6d69",
+          "n": 13801
+        },
+        {
+          "slide": "S0070",
+          "bytes": 40326328,
+          "sha256": "8cfea0db2259df4f11c814a83ae93f5fda76f471ab248bfc53cd195404ce96dc",
+          "n": 12968
+        },
+        {
+          "slide": "S0357",
+          "bytes": 37162600,
+          "sha256": "0078fba4f3ebe95c433679f2dc1070a38f73d5f667f28c20b76a2e05662577d3",
+          "n": 11843
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-007.tar",
+      "bytes": 519567360,
+      "sha256": "7544190adc64cbe5792156a02b85b28e0ccbff3894c013b300995dea71c1f2ad",
+      "slides": [
+        {
+          "slide": "S0071",
+          "bytes": 37955512,
+          "sha256": "5a659ba55ab8aa04d75a395cabb857d82004296ba43bd2ce896d41c0322c3902",
+          "n": 12248
+        },
+        {
+          "slide": "S0072",
+          "bytes": 58512744,
+          "sha256": "6e2d273ff1c085a6238d09c0e8617214f82d98a55eb6997d0e06cdb4b4b8f12a",
+          "n": 18796
+        },
+        {
+          "slide": "S0073",
+          "bytes": 20561560,
+          "sha256": "56c8f5dc23381285c6dfe939834b765ce84b2eec074d5dd6d583d1cdb5b34bf3",
+          "n": 6470
+        },
+        {
+          "slide": "S0358",
+          "bytes": 45070120,
+          "sha256": "fd45450e8411d9f81b4da958ff4a9bdd2ae60632e5c9e44c4b5a92f16a1e11ff",
+          "n": 14543
+        },
+        {
+          "slide": "S0074",
+          "bytes": 15029080,
+          "sha256": "5bf66fb6167cfc586a421ca070e62c95f93ef806d16692316e4b55e86cdf50b6",
+          "n": 4754
+        },
+        {
+          "slide": "S0075",
+          "bytes": 30048376,
+          "sha256": "5d655712f486623f7bd724247a159232d2881782c87873c210ef7eb810f6e15c",
+          "n": 9572
+        },
+        {
+          "slide": "S0359",
+          "bytes": 42697352,
+          "sha256": "d38098c402fa4f85760683de19b8e9749287515f902cf30920d8ccf85374f9a3",
+          "n": 13701
+        },
+        {
+          "slide": "S0076",
+          "bytes": 28467432,
+          "sha256": "dfb7b43471004b49413d344098e80e218e6faa47c0a5238f5e1d6d9a8202761c",
+          "n": 9067
+        },
+        {
+          "slide": "S0077",
+          "bytes": 15028824,
+          "sha256": "b9ee8e6e678165a345b66e70861242717a02fec744a393bf41124d5cbcdb8408",
+          "n": 4738
+        },
+        {
+          "slide": "S0078",
+          "bytes": 1589560,
+          "sha256": "4929401e041223cba6c312a374e86a31ee34db9f2caecd93fd9c09f8a65e42f0",
+          "n": 368
+        },
+        {
+          "slide": "S0079",
+          "bytes": 18192408,
+          "sha256": "ab0a9332cf0db5e1b1cf203ee8a5d1c4cd4ed097e61139b3cead9aaba3b157fc",
+          "n": 5854
+        },
+        {
+          "slide": "S0080",
+          "bytes": 27675944,
+          "sha256": "4e23eef0ded0f0fe6b72934023af7709a1a3e7c60259249ceccdaae74921bfc4",
+          "n": 8751
+        },
+        {
+          "slide": "S0081",
+          "bytes": 20561144,
+          "sha256": "87055c93388419de1d802871317a64e4dec4af4d102ac4b1d3edd091fff6195f",
+          "n": 6444
+        },
+        {
+          "slide": "S0360",
+          "bytes": 8705320,
+          "sha256": "8d34dd7148d239ae88f3563b0d4c71184f881b4f367fa610df57e21ba90a72d7",
+          "n": 2735
+        },
+        {
+          "slide": "S0082",
+          "bytes": 47439160,
+          "sha256": "da714dfe9f63f6d5a2917205ecdd900c81da94825c74c85737910e83e35454e0",
+          "n": 15152
+        },
+        {
+          "slide": "S0083",
+          "bytes": 52978712,
+          "sha256": "2c3ee140108e3393237de9bd31d6d6b822644d75f5ebec305f50e48059cd41c3",
+          "n": 16983
+        },
+        {
+          "slide": "S0361",
+          "bytes": 49020408,
+          "sha256": "3d5b2fc1458e3f076eb61176519473b597e4dfe1aa594ad4d49da7435619ec4f",
+          "n": 15676
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-008.tar",
+      "bytes": 534538240,
+      "sha256": "da03c1d74fb9dbf3af5aabc6a10a648b7a2a1ae7cc37a4573738e4c359962908",
+      "slides": [
+        {
+          "slide": "S0084",
+          "bytes": 52188984,
+          "sha256": "ce27977151e898a887b729252c05edf57c606b28e097af3c1d64a3186ca90c4e",
+          "n": 16777
+        },
+        {
+          "slide": "S0085",
+          "bytes": 75903144,
+          "sha256": "4d99c631af3791885dab034bafe40ab3e92170f2e087e81e6c9788ceb2e2ecd5",
+          "n": 24352
+        },
+        {
+          "slide": "S0086",
+          "bytes": 98833312,
+          "sha256": "d18019d5e8b217ed72a81a37318aabbd9a41f0b9cc644fa2adaca8046da64dad",
+          "n": 31916
+        },
+        {
+          "slide": "S0087",
+          "bytes": 25305992,
+          "sha256": "3646bd9e43affa9f2167b26412918b86ad08fd736e5ebb1429e844e9d7f212cf",
+          "n": 8085
+        },
+        {
+          "slide": "S0088",
+          "bytes": 46648024,
+          "sha256": "620af32fb866353df936bebf2e2088e5bb5ce33ad08d9c86a8b1534019c406de",
+          "n": 14858
+        },
+        {
+          "slide": "S0089",
+          "bytes": 23725288,
+          "sha256": "bf7b6286436a5c9876dbf5287f82c76d1ca38e528c53643618776718cdd3d192",
+          "n": 7595
+        },
+        {
+          "slide": "S0090",
+          "bytes": 65627640,
+          "sha256": "43e3ec83a5ce9f3d10cc746956cef69121afb7c5d7430785bdd5f0899f697e87",
+          "n": 21109
+        },
+        {
+          "slide": "S0091",
+          "bytes": 49811336,
+          "sha256": "9187a0627f7cc3eea640af9c37b31f38760ee77012546b888567ab16ea5f7afc",
+          "n": 15957
+        },
+        {
+          "slide": "S0092",
+          "bytes": 36372616,
+          "sha256": "432e377c6d0d126f75c61b9e806548892273f3f04cbc99bab16d25ddad4855eb",
+          "n": 11621
+        },
+        {
+          "slide": "S0093",
+          "bytes": 60094104,
+          "sha256": "c4a68a0535a275cc1870072f462de27775701dc04abfcc19f7b9481b04aa83ef",
+          "n": 19327
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-009.tar",
+      "bytes": 528209920,
+      "sha256": "b3a2b2b7d13e3d51295de47a698602635710e18f1f79a33fdc360740d3b6d868",
+      "slides": [
+        {
+          "slide": "S0094",
+          "bytes": 45860616,
+          "sha256": "c6717037faf47a98e1963c88ac61c6d48544971455998e61569f63552a41b0b7",
+          "n": 14797
+        },
+        {
+          "slide": "S0095",
+          "bytes": 56933624,
+          "sha256": "36044213b89c4c922fc518b91267c8eda155746762f218dbf9788c1fa468fb03",
+          "n": 18405
+        },
+        {
+          "slide": "S0096",
+          "bytes": 37164632,
+          "sha256": "355e5d02d641612182e99947cc9706559d7c7dd6672cfb00552cb0383f8c14f0",
+          "n": 11970
+        },
+        {
+          "slide": "S0097",
+          "bytes": 83018616,
+          "sha256": "70ffda4ed63764d6d2a2c81d1a30973d84cbc41e8410b018fe9ded5430f2e71d",
+          "n": 26701
+        },
+        {
+          "slide": "S0098",
+          "bytes": 41905896,
+          "sha256": "36d057063c628f460ef46b70337efadbdb6a891b15770095e3d3ef976eefe573",
+          "n": 13387
+        },
+        {
+          "slide": "S0362",
+          "bytes": 37164168,
+          "sha256": "5297906333edc014625d9232cbc77133213dfb5a2b000f1ee196e8f94663c4b7",
+          "n": 11941
+        },
+        {
+          "slide": "S0363",
+          "bytes": 67998552,
+          "sha256": "700b0563b545fe1647a8381285f02313ff4640329309946d4231eca83255b410",
+          "n": 21835
+        },
+        {
+          "slide": "S0099",
+          "bytes": 45858600,
+          "sha256": "e881b755c68c3a3e468bf1c7362e920321c9f41aad2c09175c00add71fbe2bc0",
+          "n": 14671
+        },
+        {
+          "slide": "S0100",
+          "bytes": 60094728,
+          "sha256": "dac1ee1442075c88947963a36c2a18501810b17562ae3648551b2ef13bd013d3",
+          "n": 19366
+        },
+        {
+          "slide": "S0101",
+          "bytes": 52187160,
+          "sha256": "fed38df0beb73fc35f4e73bd2c91f7237f05bf37ac077a43e5548440a143808d",
+          "n": 16663
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-010.tar",
+      "bytes": 505282560,
+      "sha256": "8b027c9ca19b44a122d26523cb2144b52755c73de1fbed168b882405f908ad4b",
+      "slides": [
+        {
+          "slide": "S0364",
+          "bytes": 48232536,
+          "sha256": "45654fb892b26df71504adae7f4a3b2776b1b380da6595408e8c264d0e62a829",
+          "n": 15586
+        },
+        {
+          "slide": "S0102",
+          "bytes": 77485544,
+          "sha256": "43e14777094abb394b64211518e7d5bf5c2d37fc9b8d041de671a99d336da26f",
+          "n": 24948
+        },
+        {
+          "slide": "S0103",
+          "bytes": 26095800,
+          "sha256": "85f81cea83bb91009bd186b84a0bb4a47d5cf15601dcbf8acdea563a9e56bb32",
+          "n": 8296
+        },
+        {
+          "slide": "S0104",
+          "bytes": 26095736,
+          "sha256": "4bcee1ac7f7015cfa04dc68b3cb96cb62b69aa7342f31362a25aecef0c535099",
+          "n": 8292
+        },
+        {
+          "slide": "S0365",
+          "bytes": 83020024,
+          "sha256": "08dc7e41d42227f644fc0c01e274cd02978d2b3c6263a0320a2a335e49950671",
+          "n": 26789
+        },
+        {
+          "slide": "S0105",
+          "bytes": 36371768,
+          "sha256": "98f093c7d0c8f959d5b4d620c65c1d3f7a3e3887432af5f1bdb58303d97ae992",
+          "n": 11568
+        },
+        {
+          "slide": "S0106",
+          "bytes": 52980520,
+          "sha256": "c7c6acab4fc1efa9476c7a282119ca7b827dabf678e60ee26492e05530d6bcfd",
+          "n": 17096
+        },
+        {
+          "slide": "S0107",
+          "bytes": 60092536,
+          "sha256": "d432e17a1776026c01639fc746945503412bad0c09b1a90d570363cc46afe208",
+          "n": 19229
+        },
+        {
+          "slide": "S0108",
+          "bytes": 61676664,
+          "sha256": "ba7434b0d6bfb68500dcee5a47b8f81aaea770b1d3740364bb53a9e539129f6f",
+          "n": 19933
+        },
+        {
+          "slide": "S0109",
+          "bytes": 33211080,
+          "sha256": "d08560c16e554e0da910088bf173a4f3b2adbc4d413b4438ce2dcd19fd71c6fe",
+          "n": 10633
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-011.tar",
+      "bytes": 536299520,
+      "sha256": "0730eb5dbe0f74315d4f11b3a60a983a8f1458f0ce651e20868877410e252d72",
+      "slides": [
+        {
+          "slide": "S0366",
+          "bytes": 43486264,
+          "sha256": "b3bdac3ad00f833c47330ca9651fc5ec758a096c8b3bee51f22d6d2301f93c6c",
+          "n": 13856
+        },
+        {
+          "slide": "S0110",
+          "bytes": 67998472,
+          "sha256": "691619f7ad1648604fdaeb1b9a987694ca7a5cdb3f170bd66b6fe40886d76cb3",
+          "n": 21830
+        },
+        {
+          "slide": "S0111",
+          "bytes": 10287480,
+          "sha256": "eac355913b3311ed6c4e8b3816569b49d12e7418f08d90e52a8294fbd6e2394d",
+          "n": 3316
+        },
+        {
+          "slide": "S0367",
+          "bytes": 26095288,
+          "sha256": "ed9b6818fad7436dbbb081e48e14d7a0de9b7e1a0c68a83eda6465f32d1f0102",
+          "n": 8264
+        },
+        {
+          "slide": "S0112",
+          "bytes": 36372280,
+          "sha256": "e9c62fdcb36b125934b39fd77fdb1d421c38b64644305e980c3b2017bbcd4718",
+          "n": 11600
+        },
+        {
+          "slide": "S0368",
+          "bytes": 30841192,
+          "sha256": "83f98283caa9a1e16103125212aa6c0e306ea189bebf00d6015bba18ba9d8c45",
+          "n": 9971
+        },
+        {
+          "slide": "S0113",
+          "bytes": 30838808,
+          "sha256": "9831e448c9ea4f5a6d238fd0464c6b94459c1939f3ea753a94a9c5a673477abb",
+          "n": 9822
+        },
+        {
+          "slide": "S0114",
+          "bytes": 19773752,
+          "sha256": "c2e0c6323f4fe49736c0e0cbe543a4c0d76d2619b3cb1288c62a31b3065005f7",
+          "n": 6384
+        },
+        {
+          "slide": "S0115",
+          "bytes": 45860968,
+          "sha256": "2016a0241df4229147f874450dfa63b46ae23975e18e1a7b0a3e24a23ab0229d",
+          "n": 14819
+        },
+        {
+          "slide": "S0116",
+          "bytes": 48232776,
+          "sha256": "24c997d48e45e4c1638a6995ba81ae3a0750e68080f192e3ce5511c1e2ad1a7a",
+          "n": 15601
+        },
+        {
+          "slide": "S0369",
+          "bytes": 48231560,
+          "sha256": "41c8da950f15e258f2edcb8597b601b59f077377f1f8ddfd3bdf2bf4825cf11c",
+          "n": 15525
+        },
+        {
+          "slide": "S0117",
+          "bytes": 33999864,
+          "sha256": "894dede0e4b25bb1341c2c56a036534150cdcb5da6f7480205738a30e2f718ed",
+          "n": 10780
+        },
+        {
+          "slide": "S0118",
+          "bytes": 4753560,
+          "sha256": "ea4c3afd4ab53c957b724692b284077823b98cab79b0859fa98da3b0f4e25d5d",
+          "n": 1510
+        },
+        {
+          "slide": "S0119",
+          "bytes": 11867384,
+          "sha256": "e61211e2d79c2c407c4a8b773399f03b70b395070feb62f2d1257412920540f6",
+          "n": 3756
+        },
+        {
+          "slide": "S0120",
+          "bytes": 5544056,
+          "sha256": "988ab3ff77e116d6e46ab170fde68c2e159404a3d53277a55b8f1df1257bef5e",
+          "n": 1764
+        },
+        {
+          "slide": "S0370",
+          "bytes": 4752968,
+          "sha256": "4a1c5732b4b1782b2b36edd134dc05febd73ae2e6636b8a06faa955de6c8a161",
+          "n": 1473
+        },
+        {
+          "slide": "S0121",
+          "bytes": 3960264,
+          "sha256": "18753aa0f746b06ecb2dc0fb2a1f4d82db5d2db92a204f328fdcf71737cf1368",
+          "n": 1081
+        },
+        {
+          "slide": "S0122",
+          "bytes": 1590664,
+          "sha256": "a6c3efff517f16acaa915edbb67168cf63ed76f0f750e1f566deb7a46e13a711",
+          "n": 437
+        },
+        {
+          "slide": "S0123",
+          "bytes": 5543368,
+          "sha256": "d997a213e2ec74ccec9322de649ea55254023343cb20bf3a6f2d75d2575c4aae",
+          "n": 1721
+        },
+        {
+          "slide": "S0124",
+          "bytes": 1590312,
+          "sha256": "07da950396365a4797a6e39899c0973df603e735825893b33099a2e8db6e0b4a",
+          "n": 415
+        },
+        {
+          "slide": "S0125",
+          "bytes": 6332216,
+          "sha256": "f3a1180322ebaf9f45c4bdd45cd485460623b5be15cf62c9abc5821aefa75682",
+          "n": 1872
+        },
+        {
+          "slide": "S0126",
+          "bytes": 3171240,
+          "sha256": "aea89b1a03ecd6c88df4c02365f62f2462d363da3779b15312067c63c5815115",
+          "n": 919
+        },
+        {
+          "slide": "S0371",
+          "bytes": 6332456,
+          "sha256": "297db0b01678a502ee924e261274e7889d13aff9635ef73a9333ade21e518617",
+          "n": 1887
+        },
+        {
+          "slide": "S0127",
+          "bytes": 11077816,
+          "sha256": "7cb527ee9078d6a23ad206411aa9dc80d2ab5ea25a486441c4217d741d75ef9b",
+          "n": 3560
+        },
+        {
+          "slide": "S0128",
+          "bytes": 7913944,
+          "sha256": "9300ba0565a58cd2116373c9d1174b34f41b433297cbcba41a35a7f03184dbcd",
+          "n": 2426
+        },
+        {
+          "slide": "S0129",
+          "bytes": 8705208,
+          "sha256": "2afab8c06d39c601234be4e45e6aed5fb8f8db91abcaf5c01c67d671646bdacd",
+          "n": 2728
+        },
+        {
+          "slide": "S0130",
+          "bytes": 8705400,
+          "sha256": "688cdfa56b321085dcaaa7ccf013f70f6e16b1e5c67f8b010926b87b8fccfa17",
+          "n": 2740
+        },
+        {
+          "slide": "S0131",
+          "bytes": 2380536,
+          "sha256": "f27c5d2027803cce91aebeaaee9a20b535574399410a6619d448580b7576aed7",
+          "n": 652
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-012.tar",
+      "bytes": 519925760,
+      "sha256": "30012edc969d1cd3f659e910608590f5bedfad058cb740d3645d94b974967760",
+      "slides": [
+        {
+          "slide": "S0132",
+          "bytes": 11868728,
+          "sha256": "8cadb801ef757ed04bfbd8ba663b85e900a9af2e2abe152149c5f26db6b96d2d",
+          "n": 3840
+        },
+        {
+          "slide": "S0133",
+          "bytes": 3170664,
+          "sha256": "7a658db7669f906f1a07aa1dc5fc37265cc81f6fd7ff34b312bb284ea02729f9",
+          "n": 883
+        },
+        {
+          "slide": "S0134",
+          "bytes": 12659048,
+          "sha256": "e918d4bdcfc3c4347d3a03030beba99823ebf7ba86b0f3aa30ac2eba48aceb4b",
+          "n": 4083
+        },
+        {
+          "slide": "S0135",
+          "bytes": 2379256,
+          "sha256": "d63f595cf10092232986e8bbba8a6fe53a9add504fb3e9f46492398f805adc61",
+          "n": 572
+        },
+        {
+          "slide": "S0136",
+          "bytes": 59305560,
+          "sha256": "6f2110d5ee0f180b78fa0eeec383dbedf19df39a5e52fbb39f7e917f6de62429",
+          "n": 19195
+        },
+        {
+          "slide": "S0137",
+          "bytes": 4749912,
+          "sha256": "fa4f8f8ba73de337257a1f91b4e660a734bc3006719b480488564047f9a39bfa",
+          "n": 1282
+        },
+        {
+          "slide": "S0138",
+          "bytes": 11867112,
+          "sha256": "bf4b80af4c9773e17966b811a5c12ac8dc769329e753c676c83e1ddf1018c2f1",
+          "n": 3739
+        },
+        {
+          "slide": "S0139",
+          "bytes": 6333032,
+          "sha256": "aed26998ffbe8660a8817068bc145144bf318b59657f8bd843e09cdeceddf82a",
+          "n": 1923
+        },
+        {
+          "slide": "S0140",
+          "bytes": 11074936,
+          "sha256": "353eb31ee46fd10e8ecf5f226cc0326abba640a2aecb76a481212ceaaca424d6",
+          "n": 3380
+        },
+        {
+          "slide": "S0141",
+          "bytes": 12658408,
+          "sha256": "221299b0953fee9c80f005dac6a390331be60e6a0f1813013e008d5f43ab6af8",
+          "n": 4043
+        },
+        {
+          "slide": "S0142",
+          "bytes": 4750200,
+          "sha256": "7f565529169eea17a5c512cc83bd87482b5b4b3f7e9f76bdaa65dd9b6d76e340",
+          "n": 1300
+        },
+        {
+          "slide": "S0143",
+          "bytes": 6332616,
+          "sha256": "65c20095e063aaefd49f7f52c4a807d402de1b0f818e7f1f29e7950a66d4124c",
+          "n": 1897
+        },
+        {
+          "slide": "S0144",
+          "bytes": 5543400,
+          "sha256": "94233e626f657c73bb3f9c09f0b2c3085205aa78be738f9cc3891688a93fa54e",
+          "n": 1723
+        },
+        {
+          "slide": "S0145",
+          "bytes": 3960712,
+          "sha256": "2d7281d9b41b052614020d0584a5c66c24521ef8692988451124b4d1a3d2e67f",
+          "n": 1109
+        },
+        {
+          "slide": "S0146",
+          "bytes": 14237992,
+          "sha256": "1986503caae579481ec9d6e230dc544702e79a76c5bad397081f3fa906372baf",
+          "n": 4463
+        },
+        {
+          "slide": "S0147",
+          "bytes": 5542376,
+          "sha256": "db417a9b68794ec4c5c9a61ca0844fb3e82c88b3a166c13d8d751d86f7cb299c",
+          "n": 1659
+        },
+        {
+          "slide": "S0148",
+          "bytes": 63257976,
+          "sha256": "a49829b29a2c2dd2a262044e84cd973a4dc01bbb72a67b6aeea7c2d5c71e5a63",
+          "n": 20461
+        },
+        {
+          "slide": "S0149",
+          "bytes": 12658968,
+          "sha256": "1ef480ea0aa03c541c6de15129f0eddb9f72cb833b873a0e12da983bac317796",
+          "n": 4078
+        },
+        {
+          "slide": "S0150",
+          "bytes": 9495160,
+          "sha256": "e133de9741e7b13b6a4948c843919f2bc825b37010377795fd02a73c1d825b2a",
+          "n": 2948
+        },
+        {
+          "slide": "S0151",
+          "bytes": 3961016,
+          "sha256": "87a8487f11ec69238b238a747dc16cbbb9afd9e9f2721f64e2016673339c217a",
+          "n": 1128
+        },
+        {
+          "slide": "S0372",
+          "bytes": 23725176,
+          "sha256": "d0f30ea9ae5dad5fa179c614307e2200d2f973ca34e6025fe86602933a31476f",
+          "n": 7588
+        },
+        {
+          "slide": "S0152",
+          "bytes": 3171240,
+          "sha256": "79acaad44a43e0e506acdb7152cfe2231fd17176e0e37c27cb1649ace5f36128",
+          "n": 919
+        },
+        {
+          "slide": "S0153",
+          "bytes": 4750792,
+          "sha256": "c4ba3fb2ca2450900cd9e33a947263ea576e908a31c3c2eb2f79b7d6019b018f",
+          "n": 1337
+        },
+        {
+          "slide": "S0154",
+          "bytes": 3171864,
+          "sha256": "bba268113641dc5082aa0336abe59e9e4f0ca8dd582b55c6b0b131ca7db82748",
+          "n": 958
+        },
+        {
+          "slide": "S0373",
+          "bytes": 3962824,
+          "sha256": "4e97046ef29a70390a8820b248ac716cd698b76dbf709f90515ffcc0bd43984d",
+          "n": 1241
+        },
+        {
+          "slide": "S0155",
+          "bytes": 6331336,
+          "sha256": "0a89ecf507957340066b0e7a65c56bc3c75b4d51bdb6bf4af5673248d9922f4c",
+          "n": 1817
+        },
+        {
+          "slide": "S0156",
+          "bytes": 2379464,
+          "sha256": "e1b51a18f2637d65a37a2023fbcdf8e7778a062eadb552b62a35fff54c2d283a",
+          "n": 585
+        },
+        {
+          "slide": "S0374",
+          "bytes": 6333784,
+          "sha256": "69491ff3bd6496d9561cdb3a13f7af1be3b374b35fb19ef5de9f7433c6ddc9df",
+          "n": 1970
+        },
+        {
+          "slide": "S0157",
+          "bytes": 3169560,
+          "sha256": "5a0d69757ca2d82252c62dfb2a76bb06d67cdf372750c477461c8fca49fef7a2",
+          "n": 814
+        },
+        {
+          "slide": "S0375",
+          "bytes": 34001800,
+          "sha256": "9e217a7ee0ce53e7b893886470225e7a87c9b6e921c97bee508da70207a9e8dc",
+          "n": 10901
+        },
+        {
+          "slide": "S0158",
+          "bytes": 6331336,
+          "sha256": "be15ac913f3c2d5fab182e6c8d149dca2d269ac09f47db33077c73b982b4eec3",
+          "n": 1817
+        },
+        {
+          "slide": "S0376",
+          "bytes": 7912584,
+          "sha256": "bb818175c5d07fb016cceaa00d68c1db4d874beb4e4662b0fdeb02517c5f78f0",
+          "n": 2341
+        },
+        {
+          "slide": "S0159",
+          "bytes": 29257032,
+          "sha256": "94c73f7710525d94a04d24ac1a975a7a4ebdb7f34e07ba435de5a705ee93880d",
+          "n": 9265
+        },
+        {
+          "slide": "S0160",
+          "bytes": 3963128,
+          "sha256": "83fdf77ea20c2ef54eac03cc413bb53963213a2d4ab7fac5adffcaf3329b9c91",
+          "n": 1260
+        },
+        {
+          "slide": "S0161",
+          "bytes": 15026824,
+          "sha256": "f411de95c6c0570f78565f2686bf01c54fb58d2de424e1cc9b0e5d396ed13fdb",
+          "n": 4613
+        },
+        {
+          "slide": "S0377",
+          "bytes": 3962616,
+          "sha256": "f6711c92bb4ffc8641830bc8f8b85792eaa2feab1e9604301f0cdeaecab1a160",
+          "n": 1228
+        },
+        {
+          "slide": "S0162",
+          "bytes": 3960568,
+          "sha256": "46a9c24c1dc74955f52095c23e137e61766492aa051f86041ee5e7da587ef14d",
+          "n": 1100
+        },
+        {
+          "slide": "S0163",
+          "bytes": 2380184,
+          "sha256": "4abc70c65f581f377238a42e83634466f056cb2e88b5cb2b01fa923cf99e5e74",
+          "n": 630
+        },
+        {
+          "slide": "S0164",
+          "bytes": 1588520,
+          "sha256": "9d8f237ca7b6efc583cdfc3aa3a52fa4910b4d1a1db1a7903b22f0b343ace03c",
+          "n": 303
+        },
+        {
+          "slide": "S0165",
+          "bytes": 5543144,
+          "sha256": "974d0f2186d806c6eea067a9bab46dd89d03e7ceb5e5e9472539528b795c6d4b",
+          "n": 1707
+        },
+        {
+          "slide": "S0166",
+          "bytes": 5540808,
+          "sha256": "bf6c651436eaf97678a11bf2cff11dcce69e836fb55250965a8302d420855c2d",
+          "n": 1561
+        },
+        {
+          "slide": "S0167",
+          "bytes": 10287032,
+          "sha256": "bf10f637aa315a7f1609ac7d0bd3ccb3d94020c710c7272b1f211b629a04f764",
+          "n": 3288
+        },
+        {
+          "slide": "S0168",
+          "bytes": 12658808,
+          "sha256": "59b12eee22f79a7c0a97555e48a18c048129b25fb86562d9585761bfc75bcda8",
+          "n": 4068
+        },
+        {
+          "slide": "S0169",
+          "bytes": 3170712,
+          "sha256": "5a7d90146c5797ec0b37ff40c7a8d3e02dcfbca09bd9c0af5d22c3d94885861a",
+          "n": 886
+        },
+        {
+          "slide": "S0170",
+          "bytes": 3172568,
+          "sha256": "c5ecad8e542c0f3e72419c6025426ab05f164af91bc8c179126874ad979f13e6",
+          "n": 1002
+        },
+        {
+          "slide": "S0171",
+          "bytes": 7123320,
+          "sha256": "8f6fc799dd2226a7311d7170aa716d30683bc00b5ca8b8749e17da7ec1e863e0",
+          "n": 2164
+        },
+        {
+          "slide": "S0172",
+          "bytes": 11078040,
+          "sha256": "75e92898d6127164cab79188c1350e763e35741862457c2c7b801f77d6d676cc",
+          "n": 3574
+        },
+        {
+          "slide": "S0173",
+          "bytes": 8705992,
+          "sha256": "aa70451551b424636dba21a2fdbacf1f7912955f404f784ad2e058278bc81a85",
+          "n": 2777
+        },
+        {
+          "slide": "S0378",
+          "bytes": 7915496,
+          "sha256": "27463b841f98a7bdf9cb668e4c82cea6b73ab03db577b3ce746d783f742d106e",
+          "n": 2523
+        },
+        {
+          "slide": "S0174",
+          "bytes": 13447880,
+          "sha256": "2e33b8144d43d1efb97b98bb3a79714ef087d2e1e2788c64cb327f252b948ef7",
+          "n": 4233
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-013.tar",
+      "bytes": 493404160,
+      "sha256": "fc9b20d2788484cfd1d8dd37268f16289c11df0c11b3609efa805e86cd838b90",
+      "slides": [
+        {
+          "slide": "S0379",
+          "bytes": 52190872,
+          "sha256": "dd28011263ffdf09f48526251ee46359be06ce8160ed58a37570a1a9304cfc91",
+          "n": 16895
+        },
+        {
+          "slide": "S0380",
+          "bytes": 55352376,
+          "sha256": "06ca4c51ecb34be86ce7077e165e3459da664b5656e6b75c51c773489b8c408b",
+          "n": 17881
+        },
+        {
+          "slide": "S0175",
+          "bytes": 70370792,
+          "sha256": "87265c54308b355da4b3dafc15bf0d7defb4bf426db906b0f29217d0002f3191",
+          "n": 22644
+        },
+        {
+          "slide": "S0176",
+          "bytes": 128874544,
+          "sha256": "6f861feed820a3e97bdbb2c3ba3c9c69ed2aa02fbfaa7ce1e5844adb9783ab85",
+          "n": 41717
+        },
+        {
+          "slide": "S0177",
+          "bytes": 48230296,
+          "sha256": "8f5da79bd95fce20468e9058b69d2ee7d5d9a15db51e900bf2026ca6be7310db",
+          "n": 15446
+        },
+        {
+          "slide": "S0178",
+          "bytes": 62466184,
+          "sha256": "c8d6efead95c247b14f03de5216331f8a5134a61be94f3b3d0b347be1fdb0ec0",
+          "n": 20126
+        },
+        {
+          "slide": "S0179",
+          "bytes": 75904728,
+          "sha256": "0a3466a89db744e643175a4e3d013c9d5e00c3f3dfb6175270e91cb7597299dd",
+          "n": 24451
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-014.tar",
+      "bytes": 487874560,
+      "sha256": "7f0a6cb6d4d4cc083482824c90594d75ce1671cb7357cf7f25700c940e02dab3",
+      "slides": [
+        {
+          "slide": "S0381",
+          "bytes": 60092872,
+          "sha256": "993b209436952bcc0ee23a3f953caae01bc452132000f958bac82ba00e73afde",
+          "n": 19250
+        },
+        {
+          "slide": "S0382",
+          "bytes": 102784304,
+          "sha256": "d7e7f8e29b5b574cfd01cda54c70fc0d778644af9450f910e93d100cd1330d70",
+          "n": 33093
+        },
+        {
+          "slide": "S0383",
+          "bytes": 71953464,
+          "sha256": "025753fcf9d5782c7e2fe2cdb59ede9c84bb6d09d3d727335fe13a2501f56965",
+          "n": 23257
+        },
+        {
+          "slide": "S0180",
+          "bytes": 37163336,
+          "sha256": "b1090e8ebb05b7211f3a17198e9b716b4ed10953d61df4b8dc581b53ba626a3c",
+          "n": 11889
+        },
+        {
+          "slide": "S0181",
+          "bytes": 53769016,
+          "sha256": "337aa010aa9275b885fe22a0c83745d1c03b9f17a8b8d1224f96da251562853f",
+          "n": 17225
+        },
+        {
+          "slide": "S0182",
+          "bytes": 71953560,
+          "sha256": "64c6aac8f25f003d319a8f45566d8afacf37b043202b9a8ca6feed2b98cca319",
+          "n": 23263
+        },
+        {
+          "slide": "S0183",
+          "bytes": 30838040,
+          "sha256": "8cad0bb9ac6ab934523883042b669bd040ade50d8c0b2345285bdb1e65076c90",
+          "n": 9774
+        },
+        {
+          "slide": "S0184",
+          "bytes": 59304008,
+          "sha256": "f5eef684b24e15ed05acb483f8604e5efcadda0bdcfdecd4bcdaf94d0bec4704",
+          "n": 19098
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-015.tar",
+      "bytes": 528220160,
+      "sha256": "adb50b07050493d602d6c41b77dbd34afe5632b2069f6770a6a7b48e722d7460",
+      "slides": [
+        {
+          "slide": "S0185",
+          "bytes": 63255320,
+          "sha256": "7e0453a26ce1d0739a691f6e84a630a8c3e832bdcf6d7605eac46c24ef6fa51b",
+          "n": 20295
+        },
+        {
+          "slide": "S0186",
+          "bytes": 29257272,
+          "sha256": "df7e91ec6716887a9425233d53a182e6ce8b9e2631de7dff6c145b912a9eb884",
+          "n": 9280
+        },
+        {
+          "slide": "S0187",
+          "bytes": 48232280,
+          "sha256": "a336004dbdc53c5c797de111e1f1110967accf46edf6d489d8239d85e7f25444",
+          "n": 15570
+        },
+        {
+          "slide": "S0384",
+          "bytes": 29257128,
+          "sha256": "1320b10490ff282a70fe9cb8687297452cb6f65304827707661aa9858327cb4b",
+          "n": 9271
+        },
+        {
+          "slide": "S0188",
+          "bytes": 60094136,
+          "sha256": "a5a1b7fa18ba7bd278bd14dc63557615de781bf3c302b41145ab5f1c835356f8",
+          "n": 19329
+        },
+        {
+          "slide": "S0189",
+          "bytes": 49810552,
+          "sha256": "d8ee3f9074c149901b7207bd0a384c65044bd691524c4d78b221b13e42a7f8f0",
+          "n": 15908
+        },
+        {
+          "slide": "S0190",
+          "bytes": 40326696,
+          "sha256": "caeca1f908838776d4c456762d31334b2464fb1ed3b640bbef5ac0a8929adc09",
+          "n": 12991
+        },
+        {
+          "slide": "S0191",
+          "bytes": 45858600,
+          "sha256": "4be071feb53b297fd931684a8e1b31ec13edcecf34d8331e4d584d77821dda4c",
+          "n": 14671
+        },
+        {
+          "slide": "S0192",
+          "bytes": 36374056,
+          "sha256": "8c53bad437582921b07ff5a9f825639a6e5d0cb6cbd9770973c1b17057e312c0",
+          "n": 11711
+        },
+        {
+          "slide": "S0385",
+          "bytes": 51399288,
+          "sha256": "ee08c207c70490d5da4dc9fd38677c944de25fdabccc5e407a26e97f7b810a89",
+          "n": 16573
+        },
+        {
+          "slide": "S0193",
+          "bytes": 37164472,
+          "sha256": "5ba351502d5ca04bd843c84320dd6775c328cf409d76b998c8efce5dc62bb297",
+          "n": 11960
+        },
+        {
+          "slide": "S0386",
+          "bytes": 37162296,
+          "sha256": "d65c38f40a68776c05834671b8210941e332fa41ad5c9cd561bc2de9ed04e0b3",
+          "n": 11824
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-016.tar",
+      "bytes": 532951040,
+      "sha256": "a09f0c9b519f8e2728c347f25ac0a3b7f220fc97176b8e76fb12215345c60ec1",
+      "slides": [
+        {
+          "slide": "S0194",
+          "bytes": 41117992,
+          "sha256": "2635a9e6fa43227bed6698600945fe78f56903e99e0372a9f559feeb82c0b5d3",
+          "n": 13295
+        },
+        {
+          "slide": "S0195",
+          "bytes": 61676504,
+          "sha256": "2131f629940ad189a299251feef2fbc5b485cac9781f0ab8cb5b3c73d283f502",
+          "n": 19923
+        },
+        {
+          "slide": "S0196",
+          "bytes": 40326184,
+          "sha256": "67065567e4d64f3a7824cbf40fe5bec32f400a27cb50a23ab47069cd183107fe",
+          "n": 12959
+        },
+        {
+          "slide": "S0197",
+          "bytes": 71161576,
+          "sha256": "897b579cd4f36e808215100899b02defd0eb137be6ca11cdb848d078d71e78ef",
+          "n": 22916
+        },
+        {
+          "slide": "S0198",
+          "bytes": 67999608,
+          "sha256": "93fd3041bc87be59dfc72255b8e8af18070d1e640aab1f50a5321404b0a6cc18",
+          "n": 21901
+        },
+        {
+          "slide": "S0199",
+          "bytes": 63254968,
+          "sha256": "cabb94fea2d1f8518e35b6b2ee10cf3a8924dcac9d4932135c159199ac9662b6",
+          "n": 20273
+        },
+        {
+          "slide": "S0200",
+          "bytes": 49811112,
+          "sha256": "141ebaaa71c69756c3e585d584f9a757f21216d2b01cd171b573335e7148827c",
+          "n": 15943
+        },
+        {
+          "slide": "S0387",
+          "bytes": 49811576,
+          "sha256": "8c91ec7e0d2c5c9aa2e269ba4c95ab995d19e33635e2b31723f63233da090163",
+          "n": 15972
+        },
+        {
+          "slide": "S0201",
+          "bytes": 43488088,
+          "sha256": "cf8eb1027628ea6245d2f355aad8547a58c50af40372bc132dc8b6e2749a4724",
+          "n": 13970
+        },
+        {
+          "slide": "S0202",
+          "bytes": 44279400,
+          "sha256": "1695fd7e21248ddd1d83262d696f6f0d607e24e5251495266f3afa846863bdcb",
+          "n": 14275
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-017.tar",
+      "bytes": 534538240,
+      "sha256": "2f6c3bb504b211802819b67981d30c43abe677cd753965b60db139efbab33272",
+      "slides": [
+        {
+          "slide": "S0388",
+          "bytes": 66418792,
+          "sha256": "782f9686b302b3ba49ad56be3793df4f59037145471007a501d4b58d7574a727",
+          "n": 21404
+        },
+        {
+          "slide": "S0203",
+          "bytes": 56930296,
+          "sha256": "8108a515cc2b4da041bc117b15aa66ed042b1631e6aaa1e49f80ee78bf5400b7",
+          "n": 18197
+        },
+        {
+          "slide": "S0204",
+          "bytes": 53768616,
+          "sha256": "4b136652604e082c73abf4da4c1efc0da038c2ea7f2407894cf7dbfdd1d8145a",
+          "n": 17200
+        },
+        {
+          "slide": "S0205",
+          "bytes": 41906792,
+          "sha256": "127e13552dd799a04cfbfcf99e9d1860e2527b4482587bba47a68742c717efa3",
+          "n": 13443
+        },
+        {
+          "slide": "S0389",
+          "bytes": 30048616,
+          "sha256": "a0c18c1198b371d34ef800f4d93fdf119ecea9e56a8f5f21be573ee302f03c25",
+          "n": 9587
+        },
+        {
+          "slide": "S0390",
+          "bytes": 42699176,
+          "sha256": "bffbccf3b623cd0646cf769aca6e356acfd7d3158803c9e489ed0c02d6c24b02",
+          "n": 13815
+        },
+        {
+          "slide": "S0206",
+          "bytes": 60883432,
+          "sha256": "c84cb2b59b0fea0fe563c409ca62c7adffa262154841b114c71224a1bfa3a6e5",
+          "n": 19508
+        },
+        {
+          "slide": "S0391",
+          "bytes": 58511608,
+          "sha256": "13b6b477db688623532dc88177b51b50b3c40c6de54aa92d41f391282aaa166d",
+          "n": 18725
+        },
+        {
+          "slide": "S0207",
+          "bytes": 41117816,
+          "sha256": "d982e0530515072130da3a64f9daa01a75a906d010f737897310b0cdd2f02180",
+          "n": 13284
+        },
+        {
+          "slide": "S0392",
+          "bytes": 49810808,
+          "sha256": "e3fed730ed1a77a7b50f8858e1402ce854010aa7d81f79a7337c91188d24397d",
+          "n": 15924
+        },
+        {
+          "slide": "S0208",
+          "bytes": 32419160,
+          "sha256": "bb59ad3ab8e22cae5d02d5974f39fa3893f9f6726410a8e38e1c62f759ec2581",
+          "n": 10290
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-018.tar",
+      "bytes": 511600640,
+      "sha256": "9512a0c4d99af906051a59741b123f3a2c8b3f0d462c79f254b83932ffd4f967",
+      "slides": [
+        {
+          "slide": "S0393",
+          "bytes": 42697544,
+          "sha256": "29e82d0e0312df2add0074fbf0f371b1b8a847d89037755a283bbffeef2559d8",
+          "n": 13713
+        },
+        {
+          "slide": "S0209",
+          "bytes": 48231688,
+          "sha256": "967a5038db40664a2188aca6555075641840c89185ac4c2e2a9f1f32f0ab4b1f",
+          "n": 15533
+        },
+        {
+          "slide": "S0210",
+          "bytes": 73532088,
+          "sha256": "7bebc41202ce3b2ef01f4793dd52d39dfa3ccf45cfe0d995526afb8aa8016080",
+          "n": 23617
+        },
+        {
+          "slide": "S0211",
+          "bytes": 52978776,
+          "sha256": "48c0668351f6089ecf0432e679f5c43ad4c0596eb4f9bac1048ae809d20df2d2",
+          "n": 16987
+        },
+        {
+          "slide": "S0394",
+          "bytes": 44277880,
+          "sha256": "01793df80113b30debf6c67fe0265fc965290af5b4a358e86f32be84f7010e57",
+          "n": 14180
+        },
+        {
+          "slide": "S0212",
+          "bytes": 39536616,
+          "sha256": "7533dbeb22cc5245ebffb180db990377225c6bb5de4b8fcff873553c24929308",
+          "n": 12763
+        },
+        {
+          "slide": "S0395",
+          "bytes": 30047992,
+          "sha256": "b6ff1e3166b898263db73e2c400b8dd1cd4de35127ae3c01db8579bc92c0b04d",
+          "n": 9548
+        },
+        {
+          "slide": "S0213",
+          "bytes": 37162712,
+          "sha256": "5d8bee9a6fc581b126244e8c0992336eca6f4c358e1c60687172c3abb230a9b8",
+          "n": 11850
+        },
+        {
+          "slide": "S0214",
+          "bytes": 59304456,
+          "sha256": "57c840962d122e4f011cca60f6d8077d56dfa500c4fe099c0184ecf9a15f8f62",
+          "n": 19126
+        },
+        {
+          "slide": "S0215",
+          "bytes": 36371096,
+          "sha256": "770d7139f9029132b70ad539e8190009b425c45ea1a82db3c5aa02956ab36591",
+          "n": 11526
+        },
+        {
+          "slide": "S0216",
+          "bytes": 47438744,
+          "sha256": "bd20a4e304894c9f98b60b70a2d218d7646b009732581b2bcb704868b60583ea",
+          "n": 15126
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-019.tar",
+      "bytes": 523489280,
+      "sha256": "bcf59090dec5d5142ce937c249966c1163cf7742bcf704e764a09fd5f5b58a0c",
+      "slides": [
+        {
+          "slide": "S0217",
+          "bytes": 58511032,
+          "sha256": "7e4a7d1667a50802ef134c15372890c5de04cf553b9d33607f64741944119dab",
+          "n": 18689
+        },
+        {
+          "slide": "S0218",
+          "bytes": 39534760,
+          "sha256": "16a644fc6d220c0e1e65475a56f76147761f5db0024b56c8dbe570cc733a8344",
+          "n": 12647
+        },
+        {
+          "slide": "S0219",
+          "bytes": 32418408,
+          "sha256": "e2ba6e0b384c43b7ff78f13b659531ca2c4b0e24988599756c780b7d3027d321",
+          "n": 10243
+        },
+        {
+          "slide": "S0220",
+          "bytes": 46648984,
+          "sha256": "e2e18d8a1384f66ca4c52b1bd14007d8bf8b9856751a559dc99da74b11f9107d",
+          "n": 14918
+        },
+        {
+          "slide": "S0221",
+          "bytes": 70370520,
+          "sha256": "089d0a2b3800605b2fc9b84c3ff64170d9892218d35c4b8d1d7111840b8dbdaa",
+          "n": 22627
+        },
+        {
+          "slide": "S0222",
+          "bytes": 40325624,
+          "sha256": "729b4f0fce5fb9bf9f028ad16811ed7900a6d122fb7d888ee7afec09e5677401",
+          "n": 12924
+        },
+        {
+          "slide": "S0223",
+          "bytes": 56143432,
+          "sha256": "564a875b492699df7c615d2bf50522b2943414195b559718d670cf1d35766306",
+          "n": 18170
+        },
+        {
+          "slide": "S0396",
+          "bytes": 41114728,
+          "sha256": "df8137e2a4291a1df0e09425a62f69cc7a1eeb795313ee4717cc7afee13f8dd8",
+          "n": 13091
+        },
+        {
+          "slide": "S0224",
+          "bytes": 51397096,
+          "sha256": "9d91f8eb820e86c36fc9da9c2d71a9a01b45461c63e3d04cddfda18d2c8cdfc8",
+          "n": 16436
+        },
+        {
+          "slide": "S0225",
+          "bytes": 18982376,
+          "sha256": "956ab8ea3f346511e3d6b03671c6033a8124e328fd49568207b160c4c132d3cd",
+          "n": 6075
+        },
+        {
+          "slide": "S0226",
+          "bytes": 25303816,
+          "sha256": "5ac6c6606b53b9b02540abc89600fce31bf536f1c6890278194234b190c1a13e",
+          "n": 7949
+        },
+        {
+          "slide": "S0227",
+          "bytes": 18192376,
+          "sha256": "2a1f90907bd9037bb5dd816141085e3bc9929e35f1f49d36878c8cf4996eecbe",
+          "n": 5852
+        },
+        {
+          "slide": "S0228",
+          "bytes": 24515704,
+          "sha256": "cc8d3ba11caaead49724a61c352663c993869c122415f85fb6a895565fe5a7bf",
+          "n": 7844
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-020.tar",
+      "bytes": 517181440,
+      "sha256": "a28296cbebc69f6241aa88fc99c33a698dcdc3768a9fcd8a368f3e192e795bd3",
+      "slides": [
+        {
+          "slide": "S0229",
+          "bytes": 23724824,
+          "sha256": "7ed3acc8af21dbc91fe0de2a89a747e05285c9245d2fb35c220771ccc7662182",
+          "n": 7566
+        },
+        {
+          "slide": "S0230",
+          "bytes": 47439656,
+          "sha256": "cff6b7188e540f351f1fcf7cc872619ff88b551ce40e30d9fb15dc817cd4a786",
+          "n": 15183
+        },
+        {
+          "slide": "S0397",
+          "bytes": 17399272,
+          "sha256": "6e6029969fb9a9430e00647ea42353d6d09faed90a97e34775ac25d6dae9c461",
+          "n": 5435
+        },
+        {
+          "slide": "S0231",
+          "bytes": 11868648,
+          "sha256": "9a5280f776dfa215499cdf38bf536848ba4ca687534f3bf0d24e191a3ce51a95",
+          "n": 3835
+        },
+        {
+          "slide": "S0232",
+          "bytes": 34791960,
+          "sha256": "e19e3f255761534567e9ba93ef421fbee86a22d33f842f3e7dfeeb28470983e7",
+          "n": 11134
+        },
+        {
+          "slide": "S0233",
+          "bytes": 26886376,
+          "sha256": "5b589a7ccfddf7bec3bfd7b191dac71c9ad6738c0d602c172553f54c0d674e44",
+          "n": 8555
+        },
+        {
+          "slide": "S0398",
+          "bytes": 66418744,
+          "sha256": "c01404caf952c86dc44789cf6b915232cf0fdc6c8e3c4729ab8254c1e04d10e9",
+          "n": 21401
+        },
+        {
+          "slide": "S0234",
+          "bytes": 52981096,
+          "sha256": "c3340ba2971c24b1f1962d83243bd67ef89385ebe73fd740e123c54ebbc1197e",
+          "n": 17132
+        },
+        {
+          "slide": "S0235",
+          "bytes": 42697768,
+          "sha256": "c4e4d7e9ca2a71824210ef11f31f057955dfecf6c3f3c0cf4a95ec368b124418",
+          "n": 13727
+        },
+        {
+          "slide": "S0236",
+          "bytes": 39536760,
+          "sha256": "839dba52993abfee4e387cc5c87d5022718d76d6feeda50ffcfa1afaee368717",
+          "n": 12772
+        },
+        {
+          "slide": "S0237",
+          "bytes": 42695528,
+          "sha256": "c98e4d5525780796e5d466499c1d6ac60df871b1d1fbe59b43141c4e1ea6bb59",
+          "n": 13587
+        },
+        {
+          "slide": "S0238",
+          "bytes": 11075064,
+          "sha256": "054abe94de49fdd291deed7665fd2bf629524ca881cd20b3aff9981614c04ff7",
+          "n": 3388
+        },
+        {
+          "slide": "S0239",
+          "bytes": 58512600,
+          "sha256": "2b162a2567f5f7ef68728d5f1b7904038e086802394f39645b3690c61746fd35",
+          "n": 18787
+        },
+        {
+          "slide": "S0240",
+          "bytes": 41117528,
+          "sha256": "134d471ed1716ed0ba6d9451f4df7f6c60f6de7fdabd6e88bcac9fc61835e6a4",
+          "n": 13266
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-021.tar",
+      "bytes": 521103360,
+      "sha256": "ce2ae9f5ed2d289af31aee61824461d13fd5b7a8e6f45a8613730462e9aef26d",
+      "slides": [
+        {
+          "slide": "S0241",
+          "bytes": 30046936,
+          "sha256": "825711518a7c40ade08cf5eb15251985d4d1420d88426a3474ebc8e12591806b",
+          "n": 9482
+        },
+        {
+          "slide": "S0399",
+          "bytes": 26884808,
+          "sha256": "f60a376ce7967a8a2d8d2b11b521a0da7e2e024969a22b2d290dec2e5f15d149",
+          "n": 8457
+        },
+        {
+          "slide": "S0242",
+          "bytes": 22145320,
+          "sha256": "50e61360b20fdafc2dcbfd8669af09bdc5d8396a908a5683b71cd6f359812b18",
+          "n": 7151
+        },
+        {
+          "slide": "S0243",
+          "bytes": 32419144,
+          "sha256": "151b845849f68fa58ecdbde9b98c3467ca9d2814931249c4c1da8ad2959989e8",
+          "n": 10289
+        },
+        {
+          "slide": "S0244",
+          "bytes": 69580504,
+          "sha256": "77627f6bce8ec2fd7d1555a9bfa82f1da653f2b288d34be6138809e81e09a93c",
+          "n": 22403
+        },
+        {
+          "slide": "S0245",
+          "bytes": 24513176,
+          "sha256": "d28724874a6a1984c4df0880d73eee12c7c85954596186105d7e2f2a5fb39cc1",
+          "n": 7686
+        },
+        {
+          "slide": "S0400",
+          "bytes": 49021688,
+          "sha256": "677291f9f436830eff68965616bc775e19cca7b7d3389cfc08fb24d668c88564",
+          "n": 15756
+        },
+        {
+          "slide": "S0246",
+          "bytes": 30048520,
+          "sha256": "78d9b491578833ccdda4c7463aedf717f204e6fd0b12396d23beccf825c4cc82",
+          "n": 9581
+        },
+        {
+          "slide": "S0247",
+          "bytes": 49020712,
+          "sha256": "0881edfd568618da432dcd9e0ec1e7b0c7171a5b6ab9efdbb16c7b1f5e224127",
+          "n": 15695
+        },
+        {
+          "slide": "S0248",
+          "bytes": 56140056,
+          "sha256": "39f8698d870a126fbb47c1d05b3ca98057c0fdfef02c74480b9467d21bef6bbd",
+          "n": 17959
+        },
+        {
+          "slide": "S0401",
+          "bytes": 41116264,
+          "sha256": "ae5a49d70131273da020794411c192e7d7cb3f9109c283db19a75b5aebc6e678",
+          "n": 13187
+        },
+        {
+          "slide": "S0249",
+          "bytes": 41117352,
+          "sha256": "e4d27075bfad13e46e991c10c54a8d8ce05b1bd9c4b438eff7273710ea0f041d",
+          "n": 13255
+        },
+        {
+          "slide": "S0402",
+          "bytes": 49019544,
+          "sha256": "da8dabcea5de221cad66e9ac2cc3305a398fc6bcc5d235e33ab21922304c21bd",
+          "n": 15622
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-022.tar",
+      "bytes": 535316480,
+      "sha256": "c5748e940bc8fa1096d71f23b42f5455adb5227f48497e9e0a30adce44b6b1ff",
+      "slides": [
+        {
+          "slide": "S0250",
+          "bytes": 68000984,
+          "sha256": "8d25924d7c899c6c33c0beba457dbdf11de185ca66bdf38a8a413784e4358c79",
+          "n": 21987
+        },
+        {
+          "slide": "S0251",
+          "bytes": 46648280,
+          "sha256": "a6e9feb7e3181c7772c8d2f2ef4de5cddcb8c6fafa3b319f2ef1562a2b479468",
+          "n": 14874
+        },
+        {
+          "slide": "S0252",
+          "bytes": 45859736,
+          "sha256": "f5992a44736ff0da898904746988b9dffbcc52fdefcf64afd6a6229dd065c886",
+          "n": 14742
+        },
+        {
+          "slide": "S0403",
+          "bytes": 43486552,
+          "sha256": "c2bccd00796ba0eeb62e27d689d2740473d44991de9d21891ec3886440e4eca4",
+          "n": 13874
+        },
+        {
+          "slide": "S0253",
+          "bytes": 42695448,
+          "sha256": "36d5f7a5130413e44940645356fb218678399766c65f0166f4fe56a1867ddfe1",
+          "n": 13582
+        },
+        {
+          "slide": "S0404",
+          "bytes": 46648600,
+          "sha256": "79c0f3efeefe9b83d38a435221aa1ce947160fff743067f84d4a444b698519e3",
+          "n": 14894
+        },
+        {
+          "slide": "S0405",
+          "bytes": 54562328,
+          "sha256": "aedf36d0f9ef84787cd1e61beafc32511d5a8e9509766b74b6b300f60b5b37b7",
+          "n": 17655
+        },
+        {
+          "slide": "S0254",
+          "bytes": 29259000,
+          "sha256": "162750f7108751986f63409807560eeede236bbba5ec3f9aa87dcca3c9e26a06",
+          "n": 9388
+        },
+        {
+          "slide": "S0255",
+          "bytes": 75902888,
+          "sha256": "6788fb8cec5f52514dd8b08757dcdedfd3fd51e1cdd960f5f852f426901d5d1a",
+          "n": 24336
+        },
+        {
+          "slide": "S0256",
+          "bytes": 46648488,
+          "sha256": "40865a1c71e182dcae5fb6149dd4c47c80645cd23c10306cc2540651f9b36dc7",
+          "n": 14887
+        },
+        {
+          "slide": "S0257",
+          "bytes": 35581992,
+          "sha256": "8ca0e0becd0c4774cd7fa495f2c5830b1850fb324501599ccaad9ef0d11ce5f5",
+          "n": 11359
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-023.tar",
+      "bytes": 493404160,
+      "sha256": "8b83285e9e395a3d1e90b69d6e08bc59d890cce1c1fddb988fc788971d39d229",
+      "slides": [
+        {
+          "slide": "S0258",
+          "bytes": 40327192,
+          "sha256": "9465ddddc2ded3552f2e3d113d99610c4a51f939fc7d1ad8e7cf8aa018ed26fe",
+          "n": 13022
+        },
+        {
+          "slide": "S0406",
+          "bytes": 47441400,
+          "sha256": "2dc5fc92d99c13269950705e61743fb8a4763443742ef399fd427273c27a3ce5",
+          "n": 15292
+        },
+        {
+          "slide": "S0259",
+          "bytes": 92504104,
+          "sha256": "90a571cc3703e7dab7c836b81f83ed64dc4df0e677f3039497f38d74c76de1b2",
+          "n": 29720
+        },
+        {
+          "slide": "S0260",
+          "bytes": 70369496,
+          "sha256": "4647e93024163187af8d434172f60937fd7a9f548cdc50c6b9cfa027daa779ba",
+          "n": 22563
+        },
+        {
+          "slide": "S0261",
+          "bytes": 58511416,
+          "sha256": "6b6b463dff7ef2e7942c7e73314ee93f7add80ee91564974877b99e5cd8b3066",
+          "n": 18713
+        },
+        {
+          "slide": "S0262",
+          "bytes": 21354488,
+          "sha256": "5c3f8695a4eab0fca14796f65c97514855f9f344756e4a9f04f32f2c1f15b719",
+          "n": 6876
+        },
+        {
+          "slide": "S0263",
+          "bytes": 50601576,
+          "sha256": "17a93d2b4e39caff676c22464d2fc903a9f9fb7f2a520b4976c38333b7cff325",
+          "n": 16195
+        },
+        {
+          "slide": "S0264",
+          "bytes": 26887352,
+          "sha256": "b9d15c3920179db23de687d1d641daa8e28f0f8546d0db28d9177d3c0abe3ba5",
+          "n": 8616
+        },
+        {
+          "slide": "S0265",
+          "bytes": 85389208,
+          "sha256": "c44d52f874ce67090568b18141b37524faa0bd1fc4e4fe5464822282e2bcb2c1",
+          "n": 27407
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-024.tar",
+      "bytes": 528199680,
+      "sha256": "01c35b61cf70402198a309bc1f2fe70659a467bf3875a116d8cf252a640625a1",
+      "slides": [
+        {
+          "slide": "S0266",
+          "bytes": 51396552,
+          "sha256": "fa90468d6044f57cea5678a7975b2ec4d624bd40c3e3b6b2b1e5109f6fcf6e6f",
+          "n": 16402
+        },
+        {
+          "slide": "S0407",
+          "bytes": 98832272,
+          "sha256": "5c281a5424269440d1580ad526d5088eabcc2d57bb7b9bbaef137da541cd3a6d",
+          "n": 31851
+        },
+        {
+          "slide": "S0267",
+          "bytes": 59304056,
+          "sha256": "45702c4738556e064c0d870c80ef1d1db1e8521d6e7620901b27bb44a8f2a809",
+          "n": 19101
+        },
+        {
+          "slide": "S0268",
+          "bytes": 30047192,
+          "sha256": "f8735fdca5950f44bd5f1e6f1e129ce33a01d727f2a3fa3bbc23d18ff50312ff",
+          "n": 9498
+        },
+        {
+          "slide": "S0269",
+          "bytes": 28467256,
+          "sha256": "1031047cb50adfb4994cd87320f850a0ccfe2ee4ca8196b4518cf7da662914e1",
+          "n": 9056
+        },
+        {
+          "slide": "S0270",
+          "bytes": 71162296,
+          "sha256": "6f262a6e31fda86e70e16913a8e3e0d938c29dd5ce0aa7ec253bacc8b76c1d14",
+          "n": 22961
+        },
+        {
+          "slide": "S0271",
+          "bytes": 65627352,
+          "sha256": "e8d1c86a77b456f6b841d8b5f88efd6da9b8a40117f32bf394e89fd33b3c93d4",
+          "n": 21091
+        },
+        {
+          "slide": "S0272",
+          "bytes": 72742600,
+          "sha256": "0acf969dc3c47d54e47d0cdd35ec20f42fa47cdbc448ea54d541dffb1ef4f2a4",
+          "n": 23426
+        },
+        {
+          "slide": "S0273",
+          "bytes": 50602472,
+          "sha256": "bc25865c449ff2341cde81a0603aed12c713261d1025a81397ddd6df7375e2d6",
+          "n": 16251
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-025.tar",
+      "bytes": 486318080,
+      "sha256": "53b5fac0320ed2973a2dd5bb3caf439b093198bbaafad3c14c1552b24a6341df",
+      "slides": [
+        {
+          "slide": "S0274",
+          "bytes": 64046408,
+          "sha256": "ebc0913a684bbfb97ac7a2b56f4cc9a8aba8fe7c00ef69b817eec544639a6296",
+          "n": 20586
+        },
+        {
+          "slide": "S0275",
+          "bytes": 33212520,
+          "sha256": "8a1566d6dbe5d81db719189d3be3110259aab99bc7303282e989676a381e32ca",
+          "n": 10723
+        },
+        {
+          "slide": "S0276",
+          "bytes": 37954248,
+          "sha256": "99a8633d5fdbb0fdec36051e1215f581e7d5f613537f7eed5982a637570b0313",
+          "n": 12169
+        },
+        {
+          "slide": "S0408",
+          "bytes": 35582440,
+          "sha256": "41cd019884f8d77a1755361d96178d504735419de422831f06b855bf62171150",
+          "n": 11387
+        },
+        {
+          "slide": "S0409",
+          "bytes": 57721608,
+          "sha256": "a45fd4b9e7df99dd9dde31f381d53926f436973b72450f87ec6a70a4627df925",
+          "n": 18502
+        },
+        {
+          "slide": "S0410",
+          "bytes": 38744792,
+          "sha256": "e162258541f166892d259e875d274355307dd5d2fd53aaca3feca7b39473c115",
+          "n": 12426
+        },
+        {
+          "slide": "S0411",
+          "bytes": 64046056,
+          "sha256": "e738a5a40930e4ab185d0302e8c42d236dc4e7cace8ef2e71bf057dab118b61f",
+          "n": 20564
+        },
+        {
+          "slide": "S0412",
+          "bytes": 32418616,
+          "sha256": "27e81e85a88b56691386152cf043dcf08a19f2bff02dab8041d2681a5faf33e9",
+          "n": 10256
+        },
+        {
+          "slide": "S0413",
+          "bytes": 18979784,
+          "sha256": "1108c023dbc45ec3f7ed94d9e6a65cc3eda9a711b46213ed4003dd7f7aadcc6e",
+          "n": 5913
+        },
+        {
+          "slide": "S0414",
+          "bytes": 36374024,
+          "sha256": "04c5dd8f9437cce5ba8f1299d10cd0fad04135ce7a9652403ba95be6ad568c7f",
+          "n": 11709
+        },
+        {
+          "slide": "S0415",
+          "bytes": 34001416,
+          "sha256": "e4c5b9a08fff1e4a7f8267a19b2f7cc9b7eb0b17d99637944cc9afde27ccd2c5",
+          "n": 10877
+        },
+        {
+          "slide": "S0416",
+          "bytes": 33210088,
+          "sha256": "bac535f78bcb6460048a6303296df0ab360fe51a23d2d2417b3014c9fa58e20e",
+          "n": 10571
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-026.tar",
+      "bytes": 501319680,
+      "sha256": "6be5cf76ac5effe1836ad640bb33c3cac16727ae539d198a04cbe6e67daadd77",
+      "slides": [
+        {
+          "slide": "S0417",
+          "bytes": 70371816,
+          "sha256": "52c45db53fcff4bd42a1cd50d5870ee9f09df70cda931f8818dce77cec65d24f",
+          "n": 22708
+        },
+        {
+          "slide": "S0418",
+          "bytes": 81436504,
+          "sha256": "13ded72ead06974457b1b4f3d1a4e6bca9b4544a62d4f048fd3680cff973d3fa",
+          "n": 26123
+        },
+        {
+          "slide": "S0419",
+          "bytes": 40326824,
+          "sha256": "3a01605c9274924257ad7804f0e778dba8bbfc23731d3740384a784689b97eeb",
+          "n": 12999
+        },
+        {
+          "slide": "S0420",
+          "bytes": 61677224,
+          "sha256": "cc35715390b01b632c5c6603762429efda605d43cf79c03d7173712d9e94a0b5",
+          "n": 19968
+        },
+        {
+          "slide": "S0421",
+          "bytes": 91716216,
+          "sha256": "4cb5cd77f0de35728152fa2224ca087d6b48e15d38d36d3c563c252c9046739c",
+          "n": 29629
+        },
+        {
+          "slide": "S0422",
+          "bytes": 54561192,
+          "sha256": "cf024bf613b7650786a965a3913d8c44a69e490f0b4209f1f74a8cbe31832946",
+          "n": 17584
+        },
+        {
+          "slide": "S0423",
+          "bytes": 39534280,
+          "sha256": "02723cd00db9854fd3d9fdaa5ab95339a67a4f34a1371bbab751606c061c0b7f",
+          "n": 12617
+        },
+        {
+          "slide": "S0424",
+          "bytes": 61673832,
+          "sha256": "532ed5d88a392ed76ea7ffa6c4715f4e4c637ce58ff9bfa64fb2137fbb13e1d2",
+          "n": 19756
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-027.tar",
+      "bytes": 527472640,
+      "sha256": "9b30b8bce56f716168d4895d76125dc06aa38ae57e275182c24a504e33a4c3df",
+      "slides": [
+        {
+          "slide": "S0277",
+          "bytes": 38746456,
+          "sha256": "d5b7f524058a4b2916db9bab24ef64134412b217b0a13cd584e536ad72e16604",
+          "n": 12530
+        },
+        {
+          "slide": "S0278",
+          "bytes": 43487224,
+          "sha256": "5ddc9079ce979846f2bf059442d8233aad12678cc495db3c6fc25382249a49ee",
+          "n": 13916
+        },
+        {
+          "slide": "S0279",
+          "bytes": 60885928,
+          "sha256": "2ac9f4accd023d6eadaf60ad438b7366e2188ec5e201118496b87654711463f8",
+          "n": 19664
+        },
+        {
+          "slide": "S0280",
+          "bytes": 31628376,
+          "sha256": "4b3bdbc0879cfa15eeadd098948519ffc5c3d736b5475405ea800d4ab9eaabfb",
+          "n": 10018
+        },
+        {
+          "slide": "S0281",
+          "bytes": 24516184,
+          "sha256": "c4eb6a19bf2574825bf819674957f2072855083b72b6826c7b8165d6f31995f2",
+          "n": 7874
+        },
+        {
+          "slide": "S0282",
+          "bytes": 35584232,
+          "sha256": "c7c8c08360d23818efa3018c5c82e5814e66083fb1a2d796433bc68626c74a95",
+          "n": 11499
+        },
+        {
+          "slide": "S0425",
+          "bytes": 37165320,
+          "sha256": "21d145fe280d62b307e450230aa6fd3e873dcde0306cb4505de2a607cd226b4c",
+          "n": 12013
+        },
+        {
+          "slide": "S0283",
+          "bytes": 34001480,
+          "sha256": "f16db28f0fcf1b8ec8af06639e1177330d17870334bcf5e7150622222facdaf2",
+          "n": 10881
+        },
+        {
+          "slide": "S0284",
+          "bytes": 28467928,
+          "sha256": "9a8be15d997ebb6bfdefdd53d25cb9d6bc28427db8a0ef61d32f632550ca586d",
+          "n": 9098
+        },
+        {
+          "slide": "S0285",
+          "bytes": 26886984,
+          "sha256": "d72b90766ff93e1e6a4987fc542db6ec15b2a93f58aa09ed0ca6feed12cfb788",
+          "n": 8593
+        },
+        {
+          "slide": "S0426",
+          "bytes": 60093800,
+          "sha256": "068adaeaf1ac67ba5a0e11b6e21d68868cde70563f58798ea8d262b525364d06",
+          "n": 19308
+        },
+        {
+          "slide": "S0286",
+          "bytes": 59305192,
+          "sha256": "55c9e80b417625fa422fe87a879ddc4fff9961ce716217ba8b8991d4bb4c9656",
+          "n": 19172
+        },
+        {
+          "slide": "S0287",
+          "bytes": 10285032,
+          "sha256": "ec49655b035eb5ff6731530d60ff29d30f796457d2122b104e148f2235c15466",
+          "n": 3163
+        },
+        {
+          "slide": "S0288",
+          "bytes": 18979784,
+          "sha256": "5b1e4f4d82f52b78a0bcbc06a4b112658d97b0604367fff7bdcbf2f669ba7b2e",
+          "n": 5913
+        },
+        {
+          "slide": "S0289",
+          "bytes": 17401368,
+          "sha256": "b7cd05fcc8231bc1479e35029243a78b8436582dabaee06e1fcb68bf2a6d16a2",
+          "n": 5566
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-028.tar",
+      "bytes": 520386560,
+      "sha256": "2391b4b362838e97318c6da9b5385ffe4701463e06234abdc89b21e716a1f060",
+      "slides": [
+        {
+          "slide": "S0290",
+          "bytes": 12656968,
+          "sha256": "98506a6fb1b9f0729ff820414e116569951662df0b94e2f77101fbddcd5e5c0d",
+          "n": 3953
+        },
+        {
+          "slide": "S0291",
+          "bytes": 18192232,
+          "sha256": "e6b2d1d943cff2c4a2a29693302e629081dd38614e6b46d0b02239f717e60e78",
+          "n": 5843
+        },
+        {
+          "slide": "S0292",
+          "bytes": 9494312,
+          "sha256": "4f7043c2bac85a2c430d28a21dcdfac0e9d3d09b690e7c43d26703618d58e2d5",
+          "n": 2895
+        },
+        {
+          "slide": "S0293",
+          "bytes": 14240104,
+          "sha256": "83ae889eeca3feb9cfb1a650e57b01a8f603823635e1a00f9e9494c409c249ce",
+          "n": 4595
+        },
+        {
+          "slide": "S0294",
+          "bytes": 7122872,
+          "sha256": "4714be41927f282e65f37e51ad0619d9d74b313eb4eaa3275477f0446afb646f",
+          "n": 2136
+        },
+        {
+          "slide": "S0427",
+          "bytes": 47442168,
+          "sha256": "c2f6ee8090aa5c68aedd768cbd7d7ff4f26e767c45425719fa19a60fda228298",
+          "n": 15340
+        },
+        {
+          "slide": "S0295",
+          "bytes": 3961688,
+          "sha256": "65bc3c289783c586f2672d15d1038cc010e05cea7417af0d7a16d49af1261d0a",
+          "n": 1170
+        },
+        {
+          "slide": "S0296",
+          "bytes": 99622000,
+          "sha256": "3c54ecc0faf6cd5caa500860ce8004f28941ff8e483450e2bc75bbfea9ba2c7c",
+          "n": 32057
+        },
+        {
+          "slide": "S0297",
+          "bytes": 43489304,
+          "sha256": "eea92537c4f6e5abfc5560b6d0eee26668223decaf1e400b2d15132ff9268539",
+          "n": 14046
+        },
+        {
+          "slide": "S0298",
+          "bytes": 63257000,
+          "sha256": "3b31aeea0a01f2301b45bc25823ac7e040398c9e570f8122218aaab89e1f9167",
+          "n": 20400
+        },
+        {
+          "slide": "S0299",
+          "bytes": 18190888,
+          "sha256": "8d5296661736f15b0650accfd719b5e8ac21789c3167b97c7353eb9780da23bf",
+          "n": 5759
+        },
+        {
+          "slide": "S0300",
+          "bytes": 18189800,
+          "sha256": "d7fa034e0dd69c2eace26c0c39d0792d8cfd3aa49eff1011f29ffe9cfdd44aa9",
+          "n": 5691
+        },
+        {
+          "slide": "S0301",
+          "bytes": 26887976,
+          "sha256": "6d1b9bba979dff4b170613eb20bddb4afb617bef21104f9c1fb1667da9ff8f9e",
+          "n": 8655
+        },
+        {
+          "slide": "S0302",
+          "bytes": 28469256,
+          "sha256": "a7317699e55a76c6bb0b6789b0a4bfb1d73e4da7be523b5b69d96c491abcfe34",
+          "n": 9181
+        },
+        {
+          "slide": "S0303",
+          "bytes": 29258344,
+          "sha256": "3595fac1e5668a8f82364b094b88c4b52b17f2002b550c1b35422451d26e36b0",
+          "n": 9347
+        },
+        {
+          "slide": "S0304",
+          "bytes": 31631304,
+          "sha256": "e8b0b7bfc87a60779c6401e59b61248c356efda7da4b5cbd67a8f980a00ad57d",
+          "n": 10201
+        },
+        {
+          "slide": "S0305",
+          "bytes": 26886120,
+          "sha256": "4391fbaf641717af14e800750828c6388b91d2fbbc70b6f2e610f97cf6e82588",
+          "n": 8539
+        },
+        {
+          "slide": "S0306",
+          "bytes": 21352872,
+          "sha256": "08b67252a825c538491f35c709f83bb6766ecd4cbc53c3710e3f411aa9faaae9",
+          "n": 6775
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-029.tar",
+      "bytes": 510044160,
+      "sha256": "fd34da962bed92c5e5152428b2bf58cc705553d5102508d11dada73993401dec",
+      "slides": [
+        {
+          "slide": "S0307",
+          "bytes": 46651928,
+          "sha256": "56ec2a922686e58ee7a8964e6ce48d445701580e39bfa6b624159876da307be6",
+          "n": 15102
+        },
+        {
+          "slide": "S0308",
+          "bytes": 36374536,
+          "sha256": "40df92e68c1e8f0c9ad647146e022b8fa6212771a88e3ad06dba72f3ae1b737a",
+          "n": 11741
+        },
+        {
+          "slide": "S0309",
+          "bytes": 24517048,
+          "sha256": "83162f7a30946f8003b74d037614c1bea3df84eec300596b8f71fd37168e4a1b",
+          "n": 7928
+        },
+        {
+          "slide": "S0428",
+          "bytes": 40323896,
+          "sha256": "0eef80e34d401a6a53941380065fd3ed809b337372eb18cdf25cd163914f0ec3",
+          "n": 12816
+        },
+        {
+          "slide": "S0310",
+          "bytes": 60092968,
+          "sha256": "51119c8b66688a5c79f19b47218393ba5bd274a89b900aab16dbd72fa50d01ee",
+          "n": 19256
+        },
+        {
+          "slide": "S0311",
+          "bytes": 51398152,
+          "sha256": "2d15cc92b850522ae1d32e03b85f7bd53c3dcb3d42f71039bb4b374ea730dfc9",
+          "n": 16502
+        },
+        {
+          "slide": "S0312",
+          "bytes": 30837336,
+          "sha256": "0e4a60232e72916101673203d062f7ef22be80803042195d7fb79391496aad18",
+          "n": 9730
+        },
+        {
+          "slide": "S0313",
+          "bytes": 70372312,
+          "sha256": "5eb13bb6f6c3b90245ad01b40aa0f83eaf62ff32294c8dab25e762453ece484a",
+          "n": 22739
+        },
+        {
+          "slide": "S0314",
+          "bytes": 63256328,
+          "sha256": "133418e0cce236be4716713e422ed11162267a2c57487a22d7e97e502d7a431d",
+          "n": 20358
+        },
+        {
+          "slide": "S0315",
+          "bytes": 30050296,
+          "sha256": "b3c30a5b4d2dfb6cd8278f4da56d653feece832824086a47970184951b057c9b",
+          "n": 9692
+        },
+        {
+          "slide": "S0316",
+          "bytes": 56143080,
+          "sha256": "630ca220133507c9d36e7687b72c0f5f5eabdad420d040b45f6d0336e3473cdc",
+          "n": 18148
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-030.tar",
+      "bytes": 511610880,
+      "sha256": "14d9d5d1cdeadcb9a72f8658912626bb5d03fb21b9726cbe1ab3b12ef84e9933",
+      "slides": [
+        {
+          "slide": "S0317",
+          "bytes": 58513528,
+          "sha256": "ae835c6dea677e39a3006fe7d4e302058ce54c0c443b474df338b25e78de13bc",
+          "n": 18845
+        },
+        {
+          "slide": "S0318",
+          "bytes": 47439640,
+          "sha256": "73a889c077302a8d9a6c2165bf2265522b4259452b6d00c4d8b37617dfc3af14",
+          "n": 15182
+        },
+        {
+          "slide": "S0319",
+          "bytes": 72743112,
+          "sha256": "1c434e253fedd39d8223644852c0d8f50bd99f918040d896a6af47eb8f84c23b",
+          "n": 23458
+        },
+        {
+          "slide": "S0320",
+          "bytes": 41906200,
+          "sha256": "898b690315f62db9d7ebb2f789264ce340f8343ecb76465dfcd51bb9b0e35378",
+          "n": 13406
+        },
+        {
+          "slide": "S0321",
+          "bytes": 45859176,
+          "sha256": "1727a15238db74acce0661fe9647cf68ee18fd2eadd4511c2e862bd855517639",
+          "n": 14707
+        },
+        {
+          "slide": "S0322",
+          "bytes": 46648968,
+          "sha256": "41ba125f31783177fa6e6cb262881279664a60fd18fdd54b907a197408bac4d9",
+          "n": 14917
+        },
+        {
+          "slide": "S0323",
+          "bytes": 35581880,
+          "sha256": "57d0f61408df5b2f8e40910b99a8d3d2194e66967f5eae874a06dcc2ab418722",
+          "n": 11352
+        },
+        {
+          "slide": "S0324",
+          "bytes": 29259768,
+          "sha256": "4b8e45472c9ba32ebe3c4ad2d57afb79b8744305865a3208dd212837b8ed04bc",
+          "n": 9436
+        },
+        {
+          "slide": "S0325",
+          "bytes": 32422296,
+          "sha256": "0a46f79afada536f3b742b5ef630703a43d93ba2adf2ca488b01d294637f601f",
+          "n": 10486
+        },
+        {
+          "slide": "S0326",
+          "bytes": 42696056,
+          "sha256": "c04ac2b1f96218236f49adac4f8c89d6e46cf126fd066f9b73f7436bc78b0ee9",
+          "n": 13620
+        },
+        {
+          "slide": "S0327",
+          "bytes": 58514136,
+          "sha256": "e3748b329eca7d46c19eb86335fd8ce74e5bcde1851d2c923161d37b5b76f0b5",
+          "n": 18883
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-031.tar",
+      "bytes": 496599040,
+      "sha256": "ad129569b41da348105a72e90e2a45f96fa8d859633148dbb32a1c024e2a89f9",
+      "slides": [
+        {
+          "slide": "S0328",
+          "bytes": 50602152,
+          "sha256": "7e549ab272240f1fb46df8a405ef1caa6f27e046465f5f66c23ad02160400995",
+          "n": 16231
+        },
+        {
+          "slide": "S0329",
+          "bytes": 1590728,
+          "sha256": "e0bda41d420f7dea746c2a1fb49fbac0658926f52dc7e7a643036242cfdff24a",
+          "n": 441
+        },
+        {
+          "slide": "S0330",
+          "bytes": 43486216,
+          "sha256": "6fd4b0f25abcc3d01b856ec91b5899039ea5aa768ff598e4c22f9dff188a93ae",
+          "n": 13853
+        },
+        {
+          "slide": "S0331",
+          "bytes": 30840888,
+          "sha256": "2823e74c8f9800a27898fd461b59ce7101497d8e04b7a86e693c4a6c47900800",
+          "n": 9952
+        },
+        {
+          "slide": "S0332",
+          "bytes": 44278920,
+          "sha256": "09c7c29d0667fc88075b5bcad52779c5f6ae8f74f8e3279f41e1cd0ea59260c3",
+          "n": 14245
+        },
+        {
+          "slide": "S0333",
+          "bytes": 35583656,
+          "sha256": "1d653fced2afb6385d70051fa170efbfebb14916a2202955c72e03f4bca98036",
+          "n": 11463
+        },
+        {
+          "slide": "S0334",
+          "bytes": 37162888,
+          "sha256": "77604d7b60b13870e40b6f85b258784aa1bec418e729d17e92694d73f1a0d2f2",
+          "n": 11861
+        },
+        {
+          "slide": "S0429",
+          "bytes": 37953448,
+          "sha256": "d7c3ce4caae5ca536c975c86a3c48a9d876a651b34e3a4cfa4a2197351e2e32a",
+          "n": 12119
+        },
+        {
+          "slide": "S0430",
+          "bytes": 56141000,
+          "sha256": "4f9c8530f5bbdbe51c1ebd5db638289937368afc201651d6037932ed28ce7150",
+          "n": 18018
+        },
+        {
+          "slide": "S0431",
+          "bytes": 45859528,
+          "sha256": "e3cd732f3234354a1f9f4f6ce7063d56daf7ed274080fafb69a5685d598b299f",
+          "n": 14729
+        },
+        {
+          "slide": "S0432",
+          "bytes": 51397240,
+          "sha256": "7fb2452de19ce6b0b35f07fe63d389091289313db0dd4f2aff9cc190f29825b3",
+          "n": 16445
+        },
+        {
+          "slide": "S0335",
+          "bytes": 61675576,
+          "sha256": "f44b06ec1981a6a4ee4c9d5bc96489e71e5ccdc7e1558a213c5f6e222c8c4d0c",
+          "n": 19865
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-032.tar",
+      "bytes": 455475200,
+      "sha256": "25cb7c527bdbdabe5499b4030d5ce58a7744d7ea89a093e66905a9554e4b2ebf",
+      "slides": [
+        {
+          "slide": "S0336",
+          "bytes": 74324536,
+          "sha256": "f08be9671d9b9d401ad7baaeeecc233ab40483d1371410ab7513ed51c40daf4c",
+          "n": 23993
+        },
+        {
+          "slide": "S0337",
+          "bytes": 52981048,
+          "sha256": "d64454d0dd6c8df4c95e5b500655f81d0ed404b20047cbf5c9d4ba807e7947ff",
+          "n": 17129
+        },
+        {
+          "slide": "S0433",
+          "bytes": 45858952,
+          "sha256": "6575fe72b0e1344a7c28220365fadfa09a43a42a8575f3cc70dd553c54a0f8db",
+          "n": 14693
+        },
+        {
+          "slide": "S0338",
+          "bytes": 53771496,
+          "sha256": "4f46e799b5924cebc45fc424b6075dff0d963fa03ed703e1ca99540fc498f99d",
+          "n": 17380
+        },
+        {
+          "slide": "S0434",
+          "bytes": 39533832,
+          "sha256": "806713847d325953873febe0a96f4b17e40ac715f46ff7b54cdc895e0dc06af2",
+          "n": 12589
+        },
+        {
+          "slide": "S0435",
+          "bytes": 59303592,
+          "sha256": "665b5918b268c7bc421149955964458f2790d099dcca784e0b5e138f0e6d81a6",
+          "n": 19072
+        },
+        {
+          "slide": "S0436",
+          "bytes": 48231608,
+          "sha256": "93755134d6cc1e9b9240c7cdc7904b4f28de1998c921255619261ae51e22f8a6",
+          "n": 15528
+        },
+        {
+          "slide": "S0437",
+          "bytes": 42698744,
+          "sha256": "72f074208398089a4a09b3cbf1e0854e0acc588331fd04be6fee7fe9fa34cf2e",
+          "n": 13788
+        },
+        {
+          "slide": "S0438",
+          "bytes": 38745928,
+          "sha256": "5a63bda74420e6d4d390857f755a1ed16ab73f16ac18a1f2511c3f1f0eb05050",
+          "n": 12497
+        }
+      ]
+    },
+    {
+      "name": "features_dinov2-033.tar",
+      "bytes": 203223040,
+      "sha256": "5183dbf953da0ec06ec6a9cf7738938c92774f9875bd3c901c98a529332fa387",
+      "slides": [
+        {
+          "slide": "S0439",
+          "bytes": 87763000,
+          "sha256": "bd6f5b6c9642ad4c21e09484dfb070303e1daee348f05a92c684a64745aa79a8",
+          "n": 28313
+        },
+        {
+          "slide": "S0339",
+          "bytes": 33212056,
+          "sha256": "3b414e8353ceb61670b2ba3cd9f16fcf5c02bacf5e4bb7266d5067b937111f66",
+          "n": 10694
+        },
+        {
+          "slide": "S0440",
+          "bytes": 26097064,
+          "sha256": "aca4ddacf7dc70a64c093745b135c294d738746a085eaa9a8256d5ec79ef6a69",
+          "n": 8375
+        },
+        {
+          "slide": "S0340",
+          "bytes": 56141096,
+          "sha256": "e95ef194ea762be34058a1a296a654e5a3febfeacd39ac088761226557c3ebe6",
+          "n": 18024
+        }
+      ]
+    }
+  ]
+}

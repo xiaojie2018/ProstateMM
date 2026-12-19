@@ -74,6 +74,8 @@ In `patients.json`, the 316 fitting patients precede the 79 evaluation patients.
 
 [Spatial training and inference](src/spatial.py) starts with frozen DINOv2 features. For each slide the input is a numeric file `tiles/Sxxxx.npz` with a tile-by-768 feature matrix named `features` and a tile-by-2 location matrix named `coords`. The 441 slides contain 5,310,252 tiles. These arrays are required to run the spatial networks directly. The regional summaries in the study data release suffice for the tabular checks above.
 
+For investigators with institutional archive access, [the slide index](data/histology_sources.json) identifies the 33 source archives by size and digest. Run `python -B src/import_slides.py ../authorised-archives ../paper-inputs` to read just the two numeric arrays per slide. The importer checks the archive and each member before converting the data to the aliases in the patient split. The original HDF5 filenames and embedded metadata remain in controlled storage.
+
 ```sh
 python -B src/spatial.py grade ../paper-inputs
 python -B src/spatial.py bcr ../paper-inputs
