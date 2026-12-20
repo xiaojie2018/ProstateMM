@@ -1,6 +1,8 @@
 """Grading fusion, risk prediction and patient-level checks for the manuscript."""
 
 import argparse
+import csv
+import hashlib
 import json
 from pathlib import Path
 
@@ -203,6 +205,44 @@ def bcr(d, refit=False):
     return results
 
 
+def appendix_b5(directory):
+    """Recompute B5 from model D and the same complete site arrays as Table 4."""
+    path = WEIGHTS / "bcr/D.json"
+    model = obj(path)
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    with (directory / "cases/B5.csv").open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+    if [r["case"] for r in rows] != ["ST-A", "CA-A", "ST-B", "CA-B"]:
+        raise ValueError("Expected the four version 2 case records in figure order")
+    for site, prefix, n in [("Stockholm", "ST", 93), ("Cambridge", "CA", 112)]:
+        data = arrays(directory / (site + ".npz"))
+        # Gene ranks use all profiles, including one without an outcome in Stockholm.
+        scores = d_external(model, data)
+        check(scores, data["probability"])
+        known = data["y"] >= 0
+        assert known.sum() == n
+        for r in rows:
+            if not r["case"].startswith(prefix + "-"):
+                continue
+            assert r["cohort"] == site and r["model"] == "D" and r["model_sha256"] == digest
+            i = int(r["row_0based"])
+            assert 0 <= i < len(scores) and known[i]
+            assert int(r["recorded_BCR"]) == data["y"][i] == int(bool(r["first_BCR_month"]))
+            assert 0 < float(r["last_followup_month"])
+            if r["first_BCR_month"]:
+                assert 0 < float(r["first_BCR_month"]) <= float(r["last_followup_month"])
+            _, grade, pt, pn, margin = data["raw_clinical"][i]
+            assert "p" + PT[int(pt)] == r["pT_input"] and PN[int(pn)] == r["pN_input"]
+            assert {"4+5": 3, "5+4": 3, "3+4": 1}[r["gleason"]] == grade
+            assert margin == int(r["margin_positive"]) == 1
+            rank = 1 + int(np.count_nonzero(scores[known] > scores[i]))
+            assert int(r["rank"]) == rank and int(r["n_evaluable"]) == n
+            check(scores[i], float(r["probability"]))
+            r["probability"] = float(scores[i])
+            r["rank"] = rank
+    return rows
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Checks require Python without optimisation flags.")
@@ -212,8 +252,6 @@ def main():
     args = cli.parse_args()
     d = args.directory
     with threadpool_limits(limits=1):
-        import csv
-
         rows = obj(d / "patients.json")
         assert len(rows) == 395 and sum(len(r["slides"]) for r in rows) == 441
         mats = grading(rows, arrays(d / "grading_eval.npz"), args.refit)
@@ -225,6 +263,8 @@ def main():
         print(
             "TCGA 68, Cambridge 112, Stockholm 94 including one missing outcome. Figure B4 verified"
         )
+        appendix_b5(d)
+        print("Figure B5 verified against Table 4 model D, including four site-specific ranks")
         if args.refit:
             print("Tabular refits checked against archived weights or predictions")
 

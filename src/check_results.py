@@ -109,6 +109,10 @@ def bootstrap(y, p, seed):
 
 
 def controlled(directory, ci):
+    from analysis import appendix_b5
+
+    appendix_b5(directory)
+    print("Figure B5 verified with the Table 4 model")
     patients = json.loads((directory / "patients.json").read_text())
     assert len(patients) == 395
     for split, sizes in [

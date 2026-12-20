@@ -1,6 +1,6 @@
 # ProstateMM
 
-Reproducibility materials for histology-based Gleason grading and prediction of recorded biochemical recurrence (BCR) after radical prostatectomy. This repository follows the December 19 manuscript. The TCGA evaluation partitions were used in previous model comparisons.
+Reproducibility materials for histology-based Gleason grading and prediction of recorded biochemical recurrence (BCR) after radical prostatectomy. This repository follows the December 20 manuscript. The TCGA evaluation partitions were used in previous model comparisons.
 
 | Analysis | Fitting | Evaluation | Result |
 |---|---:|---:|---|
@@ -30,7 +30,7 @@ The three histology checkpoints are averaged for grading. The two clinical exten
 | E | Histology and clinical | [E](models/bcr/E.json) | 0.8729 |
 | F | Histology, clinical and two continuous AR/NE scores | [Three F checkpoints](models/bcr) | 0.9042 |
 
-D is the single TCGA-fitted logistic model used for both external cohorts in Table 4 and for D in Figure 5A and Figure B4. Patients with no recorded BCR status are excluded from binary metrics. Stockholm has one such record among its 94 profiles. There is no external histology evaluation in these two cohorts.
+[Model D](models/bcr/D.json) is a single clinical and 20-gene logistic regression fitted in 269 TCGA patients. Table 4 and Figures 5A, B4 and B5 use the same frozen D weights. Patients with no recorded BCR status are excluded from binary metrics. Stockholm has one such record among its 94 profiles. There is no external histology evaluation in these two cohorts.
 
 For F the raw mean probability is used in Figure B4. Table 3 applies the [development offset](models/bcr/F_offset.json), bounded to [0, 1]. Brier scores are 0.2245 before and 0.0977 after the adjustment. The order of the 68 scores is unchanged. Figure 5B shows a fixed review budget of 20. Its counts are not operating characteristics at 0.5.
 
@@ -57,7 +57,7 @@ The [study data release](https://github.com/xiaojie2018/ProstateMM/releases/tag/
 | paper-expression | TCGA log-transformed TPM and the 19,939-gene background for the two enrichment scores in 337 patients |
 | paper-cases | Figures B1–B5 and S1 and three tables of case measurements. The pages of the histology PDF correspond to B1, B3 and B2 in that order. |
 
-For authorised analysis, set `KEY` to the path of the separately held key file. The following commands use the GitHub CLI and GnuPG. The destination for restoration must be new.
+For authorised analysis, set `KEY` to the path of the separately held key file. The following commands use the GitHub CLI and GnuPG. Use a new download folder and a new restoration directory to avoid mixing releases.
 
 ```sh
 gh release download paper-data-v2 -R xiaojie2018/ProstateMM -p '*.gpg' -D ../paper-parts
@@ -69,6 +69,17 @@ python -B src/check_results.py --inputs ../paper-inputs --ci
 The analysis refits the two grade extensions and the regression models for A–E using the stored model inputs. It uses the archived histology projection and spatial network predictions. The scoring check reconstructs both enrichment scores, all six ROC traces and the intervals reported in Tables 3 and 4 with 50,000 patient resamples stratified by recorded outcome. The external preprocessing in D computes gene ranks within each platform cohort, including the unlabelled Stockholm profile. External outcomes are excluded from fitting.
 
 In `patients.json`, the 316 fitting patients precede the 79 evaluation patients. Grades 0–3 encode GG1, GG2, GG3 and GG4/5. A BCR value of −1 marks a missing label. For binary outcomes the linked input matrix uses 269 fitting and 68 evaluation records. Use the supplied row maps in `analysis.py` when comparing predictions across files.
+
+### Regenerate Figure B5
+
+[The plotting script](src/figure_b5.py) uses the complete Stockholm and Cambridge arrays to calculate model D probabilities before selecting the four illustrated patients. Run it on the version 2 study data. The optional plotting dependency is Matplotlib 3.10.3.
+
+```sh
+python -m pip install matplotlib==3.10.3
+python -B src/figure_b5.py ../paper-inputs ../paper-figures
+```
+
+The output directory contains vector PDF, editable SVG and 600 dpi PNG files. The encrypted case archive includes the manuscript PDF panel and `cases/B5.csv`. The script checks the model digest, frozen scores, cohort-specific row indices, outcomes and ranks. A lower rank number indicates a higher predicted probability. Only labelled patients enter the ranking (93 in Stockholm and 112 in Cambridge). Event and follow-up months come from the original case records. The stage shown in the main column is the input used for Table 4. An asterisk identifies discordance with the GEO stage. The four illustrative cases do not provide a separate performance estimate.
 
 ### Spatial networks
 
