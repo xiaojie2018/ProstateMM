@@ -1,0 +1,21 @@
+﻿parameter,value
+Tile source field,"256 pixels, resized and centre-cropped to 224 $\times$ 224"
+Patch size and stride $b$,14 pixels (256 patch tokens per tile)
+Tile encoder backbone,"DINOv2 ViT-B/14, frozen"
+Tile token width $D$,768
+Tile transformer blocks $L_{v}$; heads $H_{v}$,12; 12
+Tile feed-forward width $f_{v}$,3072
+Spatial grid $G$,4 $\times$ 4 (at most 16 region tokens per slide)
+Working width $d$,128
+Slide transformer blocks $L_{s}$; heads $H_{s}$,1; 4
+Slide feed-forward width $f_{s}$,256
+Dropout probability $\rho$,0.25
+Clinical branch width $d_{c}$,32 (15 encoded covariates)
+RNA branch width $d_{r}$,16 (AR and NE)
+Concatenated width $d_{f}$; hidden width $d_{b}$,176; 64
+Grading output classes $K$,"4 (GG1, GG2, GG3 and GG4/5)"
+Grading class weight $w_{k}$,$n/(K n_k)$
+Recurrence BCE weight; ranking weight $\lambda_{\mathrm{rank}}$,$n/(2n_y)$; 0.1
+Tiles per patient per epoch (grading; recurrence),8192; 4096
+Training epochs (grading; recurrence),54; 12
+Ensemble members per reference,3

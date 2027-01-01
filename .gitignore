@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+*.key
+*.gpg
+*.tar
+*.zip
+*.h5
+*.joblib
+*.pem
+*.log
+private/
+work/
+local/
+
+# Data supplied under controlled access
+/data/manifest.json
+/data/histology_sources.json
+/data/tiles.json
+/paper-parts/
+/paper-inputs/
+.env
+*.tar.gz

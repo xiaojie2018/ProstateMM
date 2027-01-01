@@ -1,0 +1,9 @@
+{
+  "cohort": "TCGA",
+  "panel": "F",
+  "selection": "20 highest probabilities",
+  "TP": 7,
+  "FN": 1,
+  "FP": 13,
+  "TN": 47
+}
