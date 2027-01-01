@@ -215,8 +215,7 @@ def batch_input(row, transform, directory, device, sampling=None, cap=4096):
     return (*inputs, clinical.to(device), scores.to(device))
 
 
-def load_model(task, seed, device="cpu"):
-    folder = ROOT / "models"
+def load_model(task, seed, device="cpu", folder=ROOT / "models"):
     p = folder / ("grade/histology" if task == "grade" else "bcr/F")
     ck = torch.load(p.with_name(p.name + f"_{seed}.pt"), map_location="cpu", weights_only=True)
     assert ck["model"] == ("GB" if task == "grade" else "R2") and ck["seed"] == seed
@@ -228,8 +227,8 @@ def load_model(task, seed, device="cpu"):
 
 
 @torch.no_grad()
-def predict(task, directory, rows, device="cpu"):
-    nets, transforms = zip(*(load_model(task, seed, device) for seed in SEEDS))
+def predict(task, directory, rows, device="cpu", folder=ROOT / "models"):
+    nets, transforms = zip(*(load_model(task, seed, device, folder) for seed in SEEDS))
     assert all(t == transforms[0] for t in transforms)
     result = []
     for r in rows:
@@ -243,14 +242,75 @@ def predict(task, directory, rows, device="cpu"):
     return np.asarray(result).swapaxes(0, 1)
 
 
-def train(task, seed, inputs, device, dest):
+def segment_softmax(scores, groups, n):
+    peak = scores.new_full((n,), -torch.inf)
+    peak.scatter_reduce_(0, groups, scores.detach(), reduce="amax", include_self=True)
+    numer = torch.exp(scores - peak[groups])
+    denom = scores.new_zeros(n).scatter_add_(0, groups, numer)
+    return numer / denom[groups], denom > 0
+
+
+def packed(model, inputs):
+    """F development only. Pad the regional grid and mask cells without tiles."""
+    base = model
+    pooled = base.pathology
+    xx, groups, owners, clinical, arne = [], [], [], [], []
+    for i, (x, xy, slides, c, r) in enumerate(inputs):
+        cell = (xy * 4).long().clamp(0, 3)
+        groups.append(cell[:, 0] + 4 * cell[:, 1] + 16 * (slides + len(owners)))
+        owners.extend([i] * (int(slides.max()) + 1))
+        xx.append(x)
+        clinical.append(c)
+        arne.append(r)
+    device = xx[0].device
+    x = torch.cat(xx)
+    g = torch.cat(groups)
+    owner = torch.as_tensor(owners, device=device)
+    n = len(owners) * 16
+    h = pooled.projection(x)
+    attention, seen = segment_softmax(
+        (h.float() * pooled.query.float()).sum(1) / math.sqrt(pooled.dim), g, n
+    )
+    values = torch.zeros((n, pooled.dim), dtype=torch.float32, device=device)
+    values.index_add_(0, g, attention[:, None] * h.float())
+    k = torch.arange(16, device=device)
+    centers = torch.stack(((k % 4 + 0.5) / 4, (k // 4 + 0.5) / 4), dim=1)
+    tokens = values.reshape(-1, 16, pooled.dim) + pooled.position(centers)[None]
+    tok = torch.cat((pooled.cls.expand(len(owners), -1, -1), tokens), dim=1)
+    valid = torch.cat(
+        (torch.ones(len(owners), 1, device=device, dtype=torch.bool), seen.view(-1, 16)), dim=1
+    )
+    slide = pooled.transformer(tok, src_key_padding_mask=~valid)[:, 0]
+    sw, _ = segment_softmax(pooled.slide_score(slide).squeeze(-1).float(), owner, len(inputs))
+    patient = torch.zeros((len(inputs), pooled.dim), device=device).index_add_(
+        0, owner, sw[:, None] * slide.float()
+    )
+    z = torch.cat(
+        (
+            base.bcr_adapter(patient),
+            base.clinical(torch.stack(clinical)),
+            base.arne(torch.stack(arne)),
+        ),
+        dim=1,
+    )
+    return base.bcr_head(z).squeeze(1).float()
+
+
+def train(task, seed, inputs, device, dest, development=None):
     """Fit the final model. Stored per-patient selection seeds replace private identifiers."""
     rows = json.loads((inputs / "patients.json").read_text())
     grade = task == "grade"
     assert [r["split"] for r in rows] == ["fit"] * 316 + ["evaluation"] * 79
     sel = [i for i, r in enumerate(rows[:316]) if grade or r["bcr"] >= 0]
+    if development is not None:
+        assert (
+            not grade
+            and len(development) == len(set(development)) == 179
+            and set(development) <= set(sel)
+        )
+        sel = development
     data = [rows[j] for j in sel]
-    assert len(data) == (316 if grade else 269)
+    assert len(data) == (316 if grade else (269 if development is None else 179))
     if grade:
         transform = None
     else:
@@ -276,8 +336,10 @@ def train(task, seed, inputs, device, dest):
                     args = batch_input(
                         data[i], transform, inputs, device, samples[epoch - 1, sel[i]], cap
                     )
-                    values.append(net(*args)[label])
-                out = torch.stack(values).float()
+                    values.append(args if development is not None else net(*args)[label])
+                out = (
+                    packed(net, values) if development is not None else torch.stack(values).float()
+                )
             if grade:
                 loss = (weights[y] * F.cross_entropy(out, y, reduction="none")).mean()
             else:

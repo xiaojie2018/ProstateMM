@@ -68,6 +68,12 @@ def rna(directory, patients):
     assert len(genes) == len(set(genes)) == 19939
     with np.load(directory / "expression.npz") as f:
         x = f["log2_tpm"]
+    scores = ssgsea(x, genes)
+    compare(scores, [q["arne"] for q in patients if q["bcr"] in [0, 1]], 1e-8)
+    print("AR and NE enrichment verified for all 337 patients")
+
+
+def ssgsea(x, genes):
     ix = np.array([genes.index(g["matrix_symbol"]) for g in rows("tableS1.csv")]).reshape(2, 10)
     scores = []
     for row in x:
@@ -81,8 +87,7 @@ def rna(directory, patients):
             v = n - pos[jj]
             s.append(w @ v / w.sum() - (n * (n + 1) / 2 - v.sum()) / (n - len(jj)))
         scores.append(s)
-    compare(scores, [q["arne"] for q in patients if q["bcr"] in [0, 1]], 1e-8)
-    print("AR and NE enrichment verified for all 337 patients")
+    return np.array(scores)
 
 
 def bootstrap(y, p, seed):

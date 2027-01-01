@@ -62,6 +62,10 @@ def unpack(archive, part, key, dest, gpgdir):
                     spec = expected.pop(member.name)
                     if spec["bytes"] != member.size:
                         raise ValueError("Unexpected member size")
+                    if dest is None:
+                        with tar.extractfile(member) as data:
+                            verify(data, spec)
+                        continue
                     target = dest.joinpath(*path.parts)
                     target.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
                     with tar.extractfile(member) as data, target.open("xb") as output:
@@ -77,21 +81,30 @@ def unpack(archive, part, key, dest, gpgdir):
     print("Verified", archive.name, len(part["files"]), "files")
 
 
-def restore(parts, key, destination, with_tiles=False):
+def restore(parts, key, destination, with_tiles=False, manifest_dir=ROOT / "data"):
     if not shutil.which("gpg"):
         raise RuntimeError("GnuPG 2.2 or newer is required.")
-    destination = destination.resolve()
-    if destination == ROOT or ROOT in destination.parents or destination.exists():
+    if destination is not None:
+        destination = destination.resolve()
+    if destination is not None and (
+        destination == ROOT or ROOT in destination.parents or destination.exists()
+    ):
         raise ValueError("Choose a new output directory outside this checkout")
     manifests = ["manifest.json"]
     if with_tiles:
         manifests.append("tiles.json")
-    plan = [
-        p for name in manifests for p in json.loads((ROOT / "data" / name).read_text())["parts"]
-    ]
+    plan = [p for name in manifests for p in json.loads((manifest_dir / name).read_text())["parts"]]
     for part in plan:
+        if Path(part["name"]).name != part["name"]:
+            raise ValueError("Invalid archive name")
         if not (parts / part["name"]).is_file():
             raise FileNotFoundError(part["name"])
+    if destination is None:
+        with tempfile.TemporaryDirectory() as gpgdir:
+            for part in plan:
+                unpack((parts / part["name"]).resolve(), part, key.resolve(), None, Path(gpgdir))
+        print("Verified", sum(len(p["files"]) for p in plan), "members without extracting to disk")
+        return
     destination.parent.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(
         dir=destination.parent

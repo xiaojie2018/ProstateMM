@@ -1,0 +1,26 @@
+[
+  {
+    "key": "Cambridge",
+    "file": "geo/GSE70768/matrix/GSE70768_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70768/matrix/GSE70768_series_matrix.txt.gz",
+    "sha256": "3e8b8796af39d5fa65429e4ca867450cc6fecc0da9ae0ec58e6103d9127c9131"
+  },
+  {
+    "key": "Stockholm",
+    "file": "geo/GSE70769/matrix/GSE70769_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70769/matrix/GSE70769_series_matrix.txt.gz",
+    "sha256": "af36625dc15124ee0b529654bf50f1b29fe9e2d4e78306ebc99b7c4f0a3a902d"
+  },
+  {
+    "key": "annotation",
+    "file": "geo/GSE70769/miniml/GSE70769_family.xml.tgz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70769/miniml/GSE70769_family.xml.tgz",
+    "sha256": "0d44b8303138c3fda3d01dc316bc0989d677770c6bf45745e1b0d142b54aec1e"
+  },
+  {
+    "key": "supplement",
+    "file": "papers/gse70768_69/PMC4588396.1/mmc2.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4588396.1/mmc2.xlsx",
+    "sha256": "c34d119f042d5069a7e5dc4db6ab85959b92ae2952a3b9218da720921b5124b4"
+  }
+]

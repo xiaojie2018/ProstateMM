@@ -18,7 +18,7 @@ The four classes are GG1, GG2, GG3 and the combined GG4/5 group. The models used
 | Histology, age and pT | 0.7198 | 48/79 |
 | Histology, age, pT and pN | 0.7206 | 48/79 |
 
-The [grading parameters](models/grade) include three histology checkpoints and two clinical extensions. The histology predictions are averaged before the extensions combine them with a clinical posterior, accounting for the class prior. The last row corresponds to the class results in Table 2. [Grade confusion matrices](data/grade_counts.csv)
+The [grading parameters](models/grade) include three histology checkpoints and two clinical extensions. For each extension, multiply each member’s grade probabilities by the clinical posterior, divide by the training class prior, and normalise across grades. Average the three resulting distributions last. The last row corresponds to the class results in Table 2. [Grade confusion matrices](data/grade_counts.csv)
 
 ### Recorded recurrence in TCGA
 
@@ -48,52 +48,59 @@ A single logistic regression fitted in TCGA uses clinical variables and the expr
 
 Gene ranks are calculated within each platform cohort. One Stockholm profile has an unknown BCR status and contributes to the expression ranks only. The metrics and patient ranks in Figure B5 use the patients with known outcomes. The model was fitted without external outcomes.
 
-## Verify the public results
+## Reproduction guide
 
-Use a clean Python 3.10 environment and run the following commands from the repository root.
+Use a fresh Python 3.10 environment on a 64-bit machine. All commands below run at the repository root. Each output directory must be new and outside the checkout. Set your shell's Python executable to the virtual environment and leave assertions enabled.
 
 ```sh
+git clone https://github.com/xiaojie2018/ProstateMM.git
+cd ProstateMM
+python3.10 -m venv .venv
+. .venv/bin/activate
 python -m pip install -r requirements.txt
-python -B src/check_results.py
+python -B -m unittest discover -s tests -v
+python -B reproduce.py public --out ../paper-public
 ```
 
-The [verification script](src/check_results.py) checks QWK, the class results in Table 2, the six TCGA AUROC and average precision estimates, and the counts in Figure 5B using the published matrices and ROC coordinates.
+| Available inputs | What the command establishes | Boundaries |
+|---|---|---|
+| Public clone only | Release digests, synthetic forward passes through the six networks, all three grading QWKs, class metrics, six TCGA ROC areas and APs, top-20 counts, Brier and BSS arithmetic from squared-error sums, development offset, figures 1–5 | No private patients. The error sums check arithmetic, not individual scores. Rank-block intervals are independent sensitivity estimates. |
+| Public GEO and clinical workbook | Apply the released D model to both external cohorts and regenerate Table 4 with 50,000 stratified draws | Source downloads and local storage required. No TCGA patient records needed. |
+| Three controlled base archives | Refit tabular predictors and projections, reconstruct continuous molecular scores, compare saved spatial predictions and re-estimate all reported confidence limits | Spatial member outputs are cached in this tier. |
+| Base plus 33 controlled tile archives | Rerun frozen spatial models on all evaluation slides or retrain on the fit patients | Requires authorised inputs and adequate disk/GPU resources. |
+| Additional linked source files | Rebuild from TCGA XML, STAR, slides and approved field coordinates | Exact original selection, case views and identifiers remain controlled. |
 
-## Reproduce analyses with authorised inputs
-
-The public repository provides the code, fitted parameters, figures and aggregate tables. Patient-level records, tissue images, feature arrays, individual predictions, archive manifests and decryption keys are held separately under controlled access. Recomputing patient-level results, fitting models and regenerating case illustrations requires the corresponding authorised inputs. Keep the data and key outside the checkout.
-
-Study sources include [TCGA-PRAD](https://portal.gdc.cancer.gov/projects/TCGA-PRAD), [GSE70769](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70769) and [GSE70768](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70768).
-
-### Tabular models, predictions and intervals
-
-If the three encrypted study archives are supplied, place their authorised manifest at `data/manifest.json` locally. Use GnuPG 2.2 or later and set `KEY` to the path of the separately held key. The restoration command checks the archive and member digests. Choose a new destination. If the inputs are already restored, start with the analysis command.
+### Public external evaluation
 
 ```sh
-python -B src/restore.py ../paper-parts "$KEY" ../paper-inputs
-python -B src/analysis.py ../paper-inputs --refit
-python -B src/check_results.py --inputs ../paper-inputs --ci
+python -B reproduce.py external --inputs ../geo-cache --download --out ../paper-external
 ```
 
-[Analysis and inference](src/analysis.py) refits the two grading extensions and the tabular models A–E using stored inputs, including the histology projection. [Regression fitting](src/regression.py) implements the clinical and molecular models. The controlled checks reconstruct the AR and NE scores, ROC curves and intervals in Tables 3 and 4 with 50,000 patient resamples stratified by event status.
+This command retrieves the four files in the [source register](data/geo_sources.json) and verifies their SHA-256 digests. Without `--download`, supply the local files in the listed paths below the cache directory. The two NPZ files in your output contain individual-level research data. Keep them private. Use `--weights ../refit` to check an independently refitted D. A revised upstream file requires review before use.
 
-The [Figure B5 script](src/figure_b5.py) requires the authorised case table and both external cohort arrays. It verifies the four probabilities and ranks using model D before exporting a vector PDF, editable SVG and 600 dpi PNG.
+### Controlled execution
+
+Read the [data and access instructions](docs/INPUTS.md) before running these commands. An authorised researcher receives archive manifests and key material separately. No private GitHub access is needed to run the public checks.
 
 ```sh
-python -m pip install matplotlib==3.10.3
-python -B src/figure_b5.py ../paper-inputs ../paper-figures
+python -B reproduce.py verify-archives --inputs ../parts --manifests ../manifests --key ../private.key
+python -B reproduce.py restore --inputs ../parts --manifests ../manifests --key ../private.key --out ../base
+python -B reproduce.py controlled --inputs ../base --out ../paper-checked
+python -B reproduce.py refit --inputs ../base --out ../refit
 ```
 
-### Spatial models
-
-[Spatial training and inference](src/spatial.py) use frozen DINOv2 features and tile coordinates for 441 slides. To restore all inputs together, also place the authorised tile manifest at `data/tiles.json` and provide the 33 tile archives alongside the three study archives. Allow at least 35 GB of free space. Run the first command below instead of the smaller restoration above.
+Use the following full restoration in place of the base restoration if tile archives are available. Allow at least 35 GB for encrypted and decoded archives together, plus storage for outputs. The verification command accepts the same `--tiles` switch.
 
 ```sh
-python -B src/restore.py ../paper-parts "$KEY" ../paper-inputs --tiles
-python -B src/spatial.py grade ../paper-inputs
-python -B src/spatial.py bcr ../paper-inputs
+python -B reproduce.py restore --inputs ../parts --manifests ../manifests --key ../private.key --tiles --out ../full
+python -B reproduce.py blocks --inputs ../full
+python -B reproduce.py infer --inputs ../full --device cuda --verify --out ../paper-inference
+python -B reproduce.py train --task all --inputs ../full --device cuda --out ../new-weights
+python -B reproduce.py infer --inputs ../full --device cuda --weights ../new-weights --spatial-weights ../new-weights --out ../new-evaluation
 ```
 
-For a training run add `--seed 2026`, `--seed 2027` or `--seed 2028` with `--fit` and a new output path. The original training used GPU bfloat16 autocasting. Hardware and software differences can affect numerical replay.
+The first inference uses published weights. The second uses your fitted projections, regressions and spatial networks. The published offset stays fixed in both. Omit `--verify` for fresh data without archived predictions. CPU is the default. For a single run use `train --task grade --seed 2026` or `train --task bcr --seed 2026` with input, output and device arguments. A full spatial set requires all three seeds per task. GPU bfloat16, library versions, summation order, sampling order and device kernels can change a fresh fit. No retraining command overwrites the released weights.
 
-Investigators with authorised institutional HDF5 archives can use the [slide importer](src/import_slides.py) with the controlled index at `data/histology_sources.json` to prepare tile arrays. Run `python -B src/import_slides.py ../authorised-archives ../paper-inputs` after restoring the study data without tiles. The importer checks the archive and each member before extracting the numeric arrays.
+[Data dictionary and preparation](docs/INPUTS.md) · [Implementation details and interpretation](docs/METHODS.md) · [Table and figure commands](docs/OUTPUTS.md) · [Release checksums](SHA256SUMS)
+
+The public release contains aggregate study results and model parameters. Individual records, original slide and specimen links, extracted patient features, private figures, identifiers, manifests and decryption keys are held separately. This research code is intended for retrospective reproduction.

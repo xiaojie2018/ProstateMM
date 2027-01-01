@@ -1,0 +1,11 @@
+{
+  "registered": 499,
+  "excluded_without_usable_slide_features": 104,
+  "grading": 395,
+  "slides": 441,
+  "retained_tiles": 5310252,
+  "excluded_from_bcr_missing_primary_label": 58,
+  "bcr": 337,
+  "aggregate_sha256": "435fe29cfe577edd24fad6d5483d3250a82f4995b8366d23d4f2d50bddb40c57",
+  "method": "SHA-256 of compact JSON arrays for fit then evaluation. Each array contains patients, slides, counts GG1 through GG4/5, NO and YES. No identifiers. This checks totals only."
+}

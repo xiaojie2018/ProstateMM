@@ -86,7 +86,7 @@ def grading(rows, raw, refit=False):
     return matrices
 
 
-def histology(h, t):
+def descriptors(h):
     """Pool slide-by-region descriptors into the eight histology inputs used by B and E."""
     a, b = [], []
     for i in range(395):
@@ -98,8 +98,12 @@ def histology(h, t):
         tumor = (m @ v[:, 1]) / m.sum()
         a.append(np.r_[mean, tumor])
         b.append(np.sqrt(m @ ((v[:, 1] - tumor) ** 2) / m.sum()))
+    return np.stack(a), np.stack(b)
+
+
+def histology(h, t):
     projected = []
-    for i, u in enumerate([a, b]):
+    for i, u in enumerate(descriptors(h)):
         k = "block" + str(i) + "_"
         v = (np.stack(u) - t[k + "input_mean"]) / t[k + "input_sd"]
         projected.append((v - t[k + "centre"]) @ t[k + "components"].T)

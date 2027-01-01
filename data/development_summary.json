@@ -1,0 +1,9 @@
+{
+  "fit_n": 179,
+  "fit_events": 22,
+  "n": 90,
+  "events": 11,
+  "mean_raw": 0.4929748486518488,
+  "source": "Archived development evaluation, bcr_dev.models.R2.mean_probability",
+  "source_sha256": "fde6a2eece21a063adeb042b91f7afd222970131c0a883bd01be36e6941bcee2"
+}

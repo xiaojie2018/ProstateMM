@@ -22,3 +22,25 @@ local/
 /paper-inputs/
 .env
 *.tar.gz
+# Local run output and raw study material
+runs/
+*.xml
+*.gdc
+*.tsv
+*.svs
+*.tiff
+*.tif
+*.ndpi
+*.xlsx
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.pkl
+*.parquet
+*.partial
+**/patients.json
+**/slide_index.json
+**/cases/
+**/tiles/
